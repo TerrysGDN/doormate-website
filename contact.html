@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Contact Us | DoorMate — Sliding Door Specialists</title>
+<meta name="description" content="Get in touch with DoorMate — expert advice on sliding doors and hardware. Based in Cardiff. Phone, email or use our contact form."/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script>
+tailwind.config = {
+  theme: { extend: {
+    colors: {"brand-gold":"#efb627","brand-navy":"#363557","primary":"#201f40","primary-container":"#363557","on-primary":"#ffffff","secondary":"#795900","surface":"#fcf8fc","surface-container":"#f1edf0","surface-container-low":"#f6f2f6","surface-container-high":"#ebe7ea","surface-container-highest":"#e5e1e5","on-surface":"#1c1b1e","on-surface-variant":"#47464e","outline":"#78767e","outline-variant":"#c8c5ce","background":"#fcf8fc","on-background":"#1c1b1e","error":"#ba1a1a"},
+    borderRadius: {"DEFAULT":"0px","lg":"0px","xl":"0px","full":"9999px"},
+    fontFamily: {"headline-md":["Franklin Gothic Demi","Libre Franklin","Franklin Gothic Medium","Arial","sans-serif"],"headline-lg":["Franklin Gothic Demi","Libre Franklin","Franklin Gothic Medium","Arial","sans-serif"],"label-caps":["Franklin Gothic Demi","Libre Franklin","Franklin Gothic Medium","Arial","sans-serif"],"body-lg":["Franklin Gothic Demi","Libre Franklin","Franklin Gothic Medium","Arial","sans-serif"],"body-md":["Franklin Gothic Demi","Libre Franklin","Franklin Gothic Medium","Arial","sans-serif"]},
+    fontSize: {"headline-md":["24px",{"lineHeight":"1.3","fontWeight":"600"}],"headline-lg":["40px",{"lineHeight":"1.2","letterSpacing":"-0.01em","fontWeight":"700"}],"label-caps":["12px",{"lineHeight":"1","letterSpacing":"0.1em","fontWeight":"700"}],"body-lg":["18px",{"lineHeight":"1.6","fontWeight":"400"}],"body-md":["16px",{"lineHeight":"1.5","fontWeight":"400"}]}
+  }}
+}
+</script>
+<style>
+  body{font-family:'Franklin Gothic Demi','Libre Franklin','Franklin Gothic Medium',Arial,sans-serif;}
+  .material-symbols-outlined{font-variation-settings:'FILL' 0,'wght' 400,'GRAD' 0,'opsz' 24}
+  input:focus, select:focus, textarea:focus { outline: 2px solid #efb627; outline-offset: 0; }
+</style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-brand-gold selection:text-primary">
+
+<nav class="bg-white border-b border-outline-variant sticky top-0 z-50 shadow-sm">
+  <div class="max-w-[1280px] mx-auto px-5 md:px-16 flex justify-between items-center h-[72px]">
+    <a href="index.html" class="text-2xl font-bold tracking-tighter text-primary">DoorMate</a>
+    <div class="hidden lg:flex items-center gap-8">
+      <a href="shop.html?cat=barn-door-hardware" data-page="shop.html" class="text-on-surface-variant hover:text-primary font-body-md transition-colors">Barn Door Hardware</a>
+      <a href="shop.html?cat=handmade-doors" data-page="shop.html" class="text-on-surface-variant hover:text-primary font-body-md transition-colors">Handmade Doors</a>
+      <a href="shop.html?cat=pocket-door-kits" data-page="shop.html" class="text-on-surface-variant hover:text-primary font-body-md transition-colors">Pocket Door Kits</a>
+      <a href="shop.html?cat=external-sliding-kits" data-page="shop.html" class="text-on-surface-variant hover:text-primary font-body-md transition-colors">External Sliding Kits</a>
+    </div>
+    <div class="flex items-center gap-4">
+      <a href="cart.html" class="relative p-1">
+        <span class="material-symbols-outlined text-primary hover:text-brand-gold transition-colors cursor-pointer">shopping_cart</span>
+        <span class="cart-badge hidden absolute -top-1 -right-1 bg-brand-gold text-brand-navy text-[10px] font-bold w-5 h-5 flex items-center justify-center rounded-full">0</span>
+      </a>
+      <a href="contact.html" class="bg-brand-gold text-brand-navy font-label-caps px-6 py-3 text-xs font-bold tracking-widest hover:bg-brand-navy hover:text-white transition-all hidden sm:block">GET A QUOTE</a>
+      <button id="mobile-menu-btn" class="lg:hidden p-1"><span class="material-symbols-outlined text-primary">menu</span></button>
+    </div>
+  </div>
+  <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-outline-variant">
+    <div class="max-w-[1280px] mx-auto px-5 py-6 flex flex-col gap-1">
+      <a href="shop.html?cat=barn-door-hardware" class="text-primary font-body-md py-3 border-b border-outline-variant">Barn Door Hardware</a>
+      <a href="shop.html?cat=handmade-doors" class="text-primary font-body-md py-3 border-b border-outline-variant">Handmade Doors</a>
+      <a href="shop.html?cat=pocket-door-kits" class="text-primary font-body-md py-3 border-b border-outline-variant">Pocket Door Kits</a>
+      <a href="shop.html?cat=external-sliding-kits" class="text-primary font-body-md py-3 border-b border-outline-variant">External Sliding Kits</a>
+      <a href="contact.html" class="bg-brand-gold text-brand-navy font-label-caps px-6 py-3 text-xs font-bold tracking-widest text-center mt-4">GET A QUOTE</a>
+    </div>
+  </div>
+</nav>
+
+<!-- Page Header -->
+<div class="bg-brand-navy py-16">
+  <div class="max-w-[1280px] mx-auto px-5 md:px-16">
+    <nav class="flex items-center gap-2 text-xs font-body-md text-white/50 mb-4">
+      <a href="index.html" class="hover:text-white transition-colors">Home</a>
+      <span class="material-symbols-outlined text-xs">chevron_right</span>
+      <span class="text-white">Contact Us</span>
+    </nav>
+    <p class="font-label-caps text-xs tracking-widest text-brand-gold mb-3">GET IN TOUCH</p>
+    <h1 class="font-headline-lg text-[32px] md:text-[48px] font-bold text-white mb-4">We'd Love to Hear From You</h1>
+    <p class="text-white/70 font-body-md max-w-xl">Our team of sliding door specialists is here to help with product advice, quotes, technical queries and trade account enquiries.</p>
+  </div>
+</div>
+
+<!-- Contact Info + Form -->
+<main class="max-w-[1280px] mx-auto px-5 md:px-16 py-16">
+  <div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
+
+    <!-- Contact Info -->
+    <div class="lg:col-span-1 space-y-6">
+      <div class="bg-white border border-outline-variant p-8">
+        <div class="w-12 h-12 bg-brand-gold flex items-center justify-center mb-5">
+          <span class="material-symbols-outlined text-brand-navy text-2xl">phone</span>
+        </div>
+        <h3 class="font-bold text-primary text-lg font-body-md mb-2">Call Us</h3>
+        <p class="text-on-surface-variant text-sm font-body-md mb-3">Mon–Fri, 9am–5pm</p>
+        <a href="tel:02921660393" class="text-brand-navy font-bold text-xl font-body-md hover:text-primary transition-colors">029 2166 0393</a>
+      </div>
+      <div class="bg-white border border-outline-variant p-8">
+        <div class="w-12 h-12 bg-brand-navy flex items-center justify-center mb-5">
+          <span class="material-symbols-outlined text-brand-gold text-2xl">mail</span>
+        </div>
+        <h3 class="font-bold text-primary text-lg font-body-md mb-2">Email Us</h3>
+        <p class="text-on-surface-variant text-sm font-body-md mb-3">We aim to reply within one business day</p>
+        <a href="mailto:info@doormate.co.uk" class="text-brand-navy font-bold font-body-md hover:text-primary transition-colors">info@doormate.co.uk</a>
+      </div>
+      <div class="bg-white border border-outline-variant p-8">
+        <div class="w-12 h-12 bg-brand-gold flex items-center justify-center mb-5">
+          <span class="material-symbols-outlined text-brand-navy text-2xl">location_on</span>
+        </div>
+        <h3 class="font-bold text-primary text-lg font-body-md mb-2">Our Location</h3>
+        <p class="text-on-surface-variant text-sm font-body-md leading-relaxed">Cardiff<br/>South Wales</p>
+        <p class="text-on-surface-variant text-xs font-body-md mt-3">Showroom visits by appointment only.</p>
+      </div>
+      <div class="bg-surface-container-high border border-outline-variant p-6">
+        <h3 class="font-label-caps text-xs tracking-widest text-brand-gold mb-4">OPENING HOURS</h3>
+        <div class="space-y-2 text-sm font-body-md">
+          <div class="flex justify-between"><span class="text-on-surface-variant">Monday – Friday</span><span class="font-bold text-primary">9am – 5pm</span></div>
+          <div class="flex justify-between"><span class="text-on-surface-variant">Saturday</span><span class="font-bold text-primary">9am – 1pm</span></div>
+          <div class="flex justify-between"><span class="text-on-surface-variant">Sunday</span><span class="text-on-surface-variant">Closed</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Contact Form -->
+    <div class="lg:col-span-2">
+      <div class="bg-white border border-outline-variant p-8 md:p-12">
+        <h2 class="font-headline-md text-2xl text-primary mb-2">Send Us a Message</h2>
+        <p class="text-on-surface-variant font-body-md text-sm mb-8">Fill in the form below and we'll get back to you within one business day.</p>
+
+        <!-- Enquiry Type Tabs -->
+        <div class="flex flex-wrap gap-2 mb-8">
+          <button onclick="setEnquiryType(this, 'general')" data-type="general" class="enquiry-type font-label-caps text-xs tracking-widest px-5 py-3 border-2 border-brand-navy bg-brand-navy text-white transition-all">GENERAL ENQUIRY</button>
+          <button onclick="setEnquiryType(this, 'quote')" data-type="quote" class="enquiry-type font-label-caps text-xs tracking-widest px-5 py-3 border-2 border-outline-variant text-on-surface-variant hover:border-primary transition-all">REQUEST A QUOTE</button>
+          <button id="trade" onclick="setEnquiryType(this, 'trade')" data-type="trade" class="enquiry-type font-label-caps text-xs tracking-widest px-5 py-3 border-2 border-outline-variant text-on-surface-variant hover:border-primary transition-all">TRADE ACCOUNT</button>
+          <button onclick="setEnquiryType(this, 'technical')" data-type="technical" class="enquiry-type font-label-caps text-xs tracking-widest px-5 py-3 border-2 border-outline-variant text-on-surface-variant hover:border-primary transition-all">TECHNICAL HELP</button>
+        </div>
+
+        <form id="contact-form" novalidate>
+          <input type="hidden" id="enquiry-type" value="general"/>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 mb-5">
+            <div>
+              <label class="font-label-caps text-xs tracking-widest text-on-surface-variant block mb-2">FIRST NAME *</label>
+              <input type="text" required placeholder="John" class="w-full border border-outline-variant px-4 py-3 font-body-md text-sm text-on-surface bg-white"/>
+            </div>
+            <div>
+              <label class="font-label-caps text-xs tracking-widest text-on-surface-variant block mb-2">LAST NAME *</label>
+              <input type="text" required placeholder="Smith" class="w-full border border-outline-variant px-4 py-3 font-body-md text-sm text-on-surface bg-white"/>
+            </div>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 mb-5">
+            <div>
+              <label class="font-label-caps text-xs tracking-widest text-on-surface-variant block mb-2">EMAIL ADDRESS *</label>
+              <input type="email" required placeholder="john@example.com" class="w-full border border-outline-variant px-4 py-3 font-body-md text-sm text-on-surface bg-white"/>
+            </div>
+            <div>
+              <label class="font-label-caps text-xs tracking-widest text-on-surface-variant block mb-2">PHONE NUMBER</label>
+              <input type="tel" placeholder="+44 7700 900000" class="w-full border border-outline-variant px-4 py-3 font-body-md text-sm text-on-surface bg-white"/>
+            </div>
+          </div>
+
+          <!-- Quote-specific fields -->
+          <div id="quote-fields" class="hidden mb-5">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 mb-5">
+              <div>
+                <label class="font-label-caps text-xs tracking-widest text-on-surface-variant block mb-2">PRODUCT TYPE</label>
+                <select class="w-full border border-outline-variant px-4 py-3 font-body-md text-sm text-on-surface bg-white">
+                  <option>Select product category</option>
+                  <option>Barn Door Hardware</option>
+                  <option>Handmade Doors</option>
+                  <option>Pocket Door Kits</option>
+                  <option>External Sliding Kits</option>
+                </select>
+              </div>
+              <div>
+                <label class="font-label-caps text-xs tracking-widest text-on-surface-variant block mb-2">NUMBER OF DOORS</label>
+                <select class="w-full border border-outline-variant px-4 py-3 font-body-md text-sm text-on-surface bg-white">
+                  <option>1</option>
+                  <option>2–3</option>
+                  <option>4–10</option>
+                  <option>10+</option>
+                </select>
+              </div>
+            </div>
+            <div class="mb-5">
+              <label class="font-label-caps text-xs tracking-widest text-on-surface-variant block mb-2">DOOR DIMENSIONS (if known)</label>
+              <input type="text" placeholder="e.g. 2040mm × 826mm" class="w-full border border-outline-variant px-4 py-3 font-body-md text-sm text-on-surface bg-white"/>
+            </div>
+          </div>
+
+          <!-- Trade-specific fields -->
+          <div id="trade-fields" class="hidden mb-5">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div>
+                <label class="font-label-caps text-xs tracking-widest text-on-surface-variant block mb-2">COMPANY NAME</label>
+                <input type="text" placeholder="Your company" class="w-full border border-outline-variant px-4 py-3 font-body-md text-sm text-on-surface bg-white"/>
+              </div>
+              <div>
+                <label class="font-label-caps text-xs tracking-widest text-on-surface-variant block mb-2">TRADE TYPE</label>
+                <select class="w-full border border-outline-variant px-4 py-3 font-body-md text-sm text-on-surface bg-white">
+                  <option>Select type</option>
+                  <option>Architect / Designer</option>
+                  <option>Builder / Contractor</option>
+                  <option>Kitchen / Bathroom Fitter</option>
+                  <option>Carpenter / Joiner</option>
+                  <option>Other</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <div class="mb-5">
+            <label class="font-label-caps text-xs tracking-widest text-on-surface-variant block mb-2">YOUR MESSAGE *</label>
+            <textarea rows="5" required placeholder="Tell us how we can help..." class="w-full border border-outline-variant px-4 py-3 font-body-md text-sm text-on-surface bg-white resize-none"></textarea>
+          </div>
+
+          <div class="mb-8">
+            <label class="flex items-start gap-3 cursor-pointer">
+              <input type="checkbox" class="mt-1 border-outline-variant"/>
+              <span class="text-on-surface-variant text-sm font-body-md">I'd like to receive occasional product updates and offers from DoorMate.</span>
+            </label>
+          </div>
+
+          <button type="submit" class="w-full sm:w-auto bg-brand-navy text-white font-label-caps tracking-widest text-sm px-12 py-5 hover:bg-brand-gold hover:text-brand-navy transition-all font-bold flex items-center gap-3">
+            <span class="material-symbols-outlined text-lg">send</span> SEND MESSAGE
+          </button>
+        </form>
+
+        <!-- Success State -->
+        <div id="form-success" class="hidden text-center py-12">
+          <div class="w-20 h-20 bg-brand-gold flex items-center justify-center mx-auto mb-6">
+            <span class="material-symbols-outlined text-4xl text-brand-navy" style="font-variation-settings:'FILL' 1">check_circle</span>
+          </div>
+          <h3 class="font-headline-md text-2xl text-primary mb-3">Message Sent!</h3>
+          <p class="text-on-surface-variant font-body-md mb-8">Thank you for getting in touch. One of our team members will respond within one business day.</p>
+          <button onclick="resetForm()" class="font-label-caps text-xs tracking-widest text-primary border-b-2 border-brand-gold pb-1 hover:text-brand-navy">SEND ANOTHER MESSAGE</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<!-- FAQ Section -->
+<section class="py-20 bg-white">
+  <div class="max-w-[1280px] mx-auto px-5 md:px-16">
+    <div class="max-w-3xl mx-auto">
+      <div class="text-center mb-12">
+        <p class="font-label-caps text-xs tracking-widest text-brand-gold mb-3">COMMON QUESTIONS</p>
+        <h2 class="font-headline-lg text-3xl text-primary">Frequently Asked Questions</h2>
+      </div>
+      <div class="space-y-3" id="faq-list">
+        <!-- FAQs rendered by JS -->
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-primary text-on-primary">
+  <div class="max-w-[1280px] mx-auto px-5 md:px-16 pt-16 pb-8">
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+      <div class="col-span-2 lg:col-span-1">
+        <div class="text-2xl font-bold text-brand-gold mb-4">DoorMate</div>
+        <p class="text-white/60 font-body-md text-sm mb-4">The UK's Leading Sliding Door Specialists since 2009.</p>
+        <p class="text-white/60 text-xs mt-2">029 2166 0393</p>
+        <p class="text-white/60 text-xs mt-1">info@doormate.co.uk</p>
+      </div>
+      <div>
+        <h4 class="font-label-caps text-xs tracking-widest text-brand-gold mb-5">PRODUCTS</h4>
+        <ul class="space-y-2">
+          <li><a href="shop.html?cat=barn-door-hardware" class="text-white/60 hover:text-white text-sm font-body-md">Barn Door Hardware</a></li>
+          <li><a href="shop.html?cat=handmade-doors" class="text-white/60 hover:text-white text-sm font-body-md">Handmade Doors</a></li>
+          <li><a href="shop.html?cat=pocket-door-kits" class="text-white/60 hover:text-white text-sm font-body-md">Pocket Door Kits</a></li>
+          <li><a href="shop.html?cat=external-sliding-kits" class="text-white/60 hover:text-white text-sm font-body-md">External Sliding Kits</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-label-caps text-xs tracking-widest text-brand-gold mb-5">COMPANY</h4>
+        <ul class="space-y-2">
+          <li><a href="about.html" class="text-white/60 hover:text-white text-sm font-body-md">About Us</a></li>
+          <li><a href="contact.html" class="text-white font-bold text-sm font-body-md">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-label-caps text-xs tracking-widest text-brand-gold mb-5">SUPPORT</h4>
+        <ul class="space-y-2">
+          <li><a href="#" class="text-white/60 hover:text-white text-sm font-body-md">Delivery Info</a></li>
+          <li><a href="#" class="text-white/60 hover:text-white text-sm font-body-md">Returns Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-white/10 pt-6">
+      <p class="text-white/40 text-xs font-body-md text-center">© 2026 DoorMate. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/products.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/main.js"></script>
+<script>
+  const FAQS = [
+    { q: "Do you offer made-to-measure hardware?", a: "Yes! All our barn door hardware is available in made-to-measure sizes. Simply contact us with your door dimensions and we'll provide a personalised quote within 24 hours." },
+    { q: "How long does delivery take?", a: "Standard hardware orders are dispatched within 1–2 working days and delivered within 3–5 working days. Handmade pine doors typically take 2–3 weeks depending on specification. Delivery is £45.00 to UK mainland." },
+    { q: "Do you have trade accounts?", a: "Absolutely. We welcome architects, interior designers, builders and joiners to open a trade account. Trade customers benefit from preferential pricing, priority lead times and dedicated support. Contact us or click the Trade Account enquiry type above." },
+    { q: "What warranty do your products carry?", a: "All sliding hardware carries a minimum 5-year warranty. Handmade timber doors carry a 10-year structural warranty. Warranty covers manufacturing defects and hardware failure under normal use." },
+    { q: "Can I visit your showroom?", a: "Yes — our Cardiff workshop has a showroom displaying our range of hardware and doors. Visits are by appointment only. Call 029 2166 0393 or complete the contact form to book." },
+    { q: "Do you provide installation?", a: "We supply full installation guides for DIY installation. We can also recommend trusted local fitters and offer an installation service in the Cardiff and South Wales area — ask for details." }
+  ];
+
+  function renderFAQs() {
+    document.getElementById('faq-list').innerHTML = FAQS.map((f, i) => `
+      <div class="border border-outline-variant bg-white overflow-hidden">
+        <button onclick="toggleFAQ(${i})" class="w-full text-left flex items-center justify-between px-6 py-5 hover:bg-surface-container transition-colors">
+          <span class="font-bold text-primary font-body-md text-sm pr-4">${f.q}</span>
+          <span id="faq-icon-${i}" class="material-symbols-outlined text-brand-gold text-xl flex-shrink-0">add</span>
+        </button>
+        <div id="faq-ans-${i}" class="hidden px-6 pb-5 border-t border-outline-variant pt-5">
+          <p class="text-on-surface-variant font-body-md text-sm leading-relaxed">${f.a}</p>
+        </div>
+      </div>`
+    ).join('');
+  }
+
+  function toggleFAQ(i) {
+    const ans = document.getElementById('faq-ans-' + i);
+    const icon = document.getElementById('faq-icon-' + i);
+    const open = !ans.classList.contains('hidden');
+    ans.classList.toggle('hidden', open);
+    icon.textContent = open ? 'add' : 'remove';
+  }
+
+  function setEnquiryType(btn, type) {
+    document.querySelectorAll('.enquiry-type').forEach(b => {
+      b.classList.remove('bg-brand-navy', 'text-white', 'border-brand-navy');
+      b.classList.add('border-outline-variant', 'text-on-surface-variant');
+    });
+    btn.classList.add('bg-brand-navy', 'text-white', 'border-brand-navy');
+    btn.classList.remove('border-outline-variant', 'text-on-surface-variant');
+    document.getElementById('enquiry-type').value = type;
+    document.getElementById('quote-fields').classList.toggle('hidden', type !== 'quote');
+    document.getElementById('trade-fields').classList.toggle('hidden', type !== 'trade');
+  }
+
+  document.getElementById('contact-form').addEventListener('submit', e => {
+    e.preventDefault();
+    document.getElementById('contact-form').classList.add('hidden');
+    document.getElementById('form-success').classList.remove('hidden');
+  });
+
+  function resetForm() {
+    document.getElementById('contact-form').classList.remove('hidden');
+    document.getElementById('form-success').classList.add('hidden');
+    document.getElementById('contact-form').reset();
+  }
+
+  // Check for #trade anchor
+  if (window.location.hash === '#trade') {
+    const tradeBtn = document.querySelector('[data-type="trade"]');
+    if (tradeBtn) setEnquiryType(tradeBtn, 'trade');
+  }
+
+  renderFAQs();
+</script>
+</body>
+</html>

@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Shop All Products | DoorMate — Barn Door Hardware Specialists</title>
+<meta name="description" content="Shop DoorMate's full range of barn door hardware, handmade pine doors, pocket door kits and external sliding kits. UK manufactured. Trading since 2009."/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script>
+tailwind.config = {
+  theme: { extend: {
+    colors: {"brand-gold":"#efb627","brand-navy":"#363557","primary":"#201f40","primary-container":"#363557","on-primary":"#ffffff","surface":"#fcf8fc","surface-container":"#f1edf0","surface-container-high":"#ebe7ea","surface-container-highest":"#e5e1e5","on-surface":"#1c1b1e","on-surface-variant":"#47464e","outline":"#78767e","outline-variant":"#c8c5ce","background":"#fcf8fc","on-background":"#1c1b1e","error":"#ba1a1a"},
+    borderRadius: {"DEFAULT":"0px","lg":"0px","xl":"0px","full":"9999px"},
+    fontFamily: {"label-caps":["'Franklin Gothic Demi'","'Libre Franklin'","sans-serif"],"body-md":["'Franklin Gothic Demi'","'Libre Franklin'","sans-serif"]},
+    fontSize: {"label-caps":["12px",{"lineHeight":"1","letterSpacing":"0.1em","fontWeight":"700"}],"body-md":["16px",{"lineHeight":"1.5","fontWeight":"400"}]}
+  }}
+}
+</script>
+<style>
+  body{font-family:'Franklin Gothic Demi','Libre Franklin','Franklin Gothic Medium',Arial,sans-serif}
+  .material-symbols-outlined{font-variation-settings:'FILL' 0,'wght' 400,'GRAD' 0,'opsz' 24}
+</style>
+</head>
+<body class="bg-background text-on-background selection:bg-brand-gold selection:text-primary">
+
+<nav class="bg-white border-b border-outline-variant sticky top-0 z-50 shadow-sm">
+  <div class="max-w-[1280px] mx-auto px-5 md:px-16 flex justify-between items-center h-[72px]">
+    <a href="index.html" class="text-2xl font-bold tracking-tighter text-primary">DoorMate</a>
+    <div class="hidden lg:flex items-center gap-8">
+      <a href="shop.html?cat=barn-door-hardware" class="text-on-surface-variant hover:text-primary text-base transition-colors">Barn Door Hardware</a>
+      <a href="shop.html?cat=handmade-doors" class="text-on-surface-variant hover:text-primary text-base transition-colors">Handmade Doors</a>
+      <a href="shop.html?cat=pocket-door-kits" class="text-on-surface-variant hover:text-primary text-base transition-colors">Pocket Door Kits</a>
+      <a href="shop.html?cat=external-sliding-kits" class="text-on-surface-variant hover:text-primary text-base transition-colors">External Sliding Kits</a>
+    </div>
+    <div class="flex items-center gap-4">
+      <a href="cart.html" class="relative p-1">
+        <span class="material-symbols-outlined text-primary hover:text-brand-gold transition-colors cursor-pointer">shopping_cart</span>
+        <span class="cart-badge hidden absolute -top-1 -right-1 bg-brand-gold text-brand-navy text-[10px] font-bold w-5 h-5 flex items-center justify-center rounded-full">0</span>
+      </a>
+      <a href="contact.html" class="bg-brand-gold text-brand-navy px-6 py-3 text-xs font-bold tracking-widest hover:bg-brand-navy hover:text-white transition-all hidden sm:block">GET A QUOTE</a>
+      <button id="mobile-menu-btn" class="lg:hidden p-1"><span class="material-symbols-outlined text-primary">menu</span></button>
+    </div>
+  </div>
+  <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-outline-variant">
+    <div class="max-w-[1280px] mx-auto px-5 py-6 flex flex-col gap-1">
+      <a href="shop.html?cat=barn-door-hardware" class="text-primary py-3 border-b border-outline-variant">Barn Door Hardware</a>
+      <a href="shop.html?cat=handmade-doors" class="text-primary py-3 border-b border-outline-variant">Handmade Doors</a>
+      <a href="shop.html?cat=pocket-door-kits" class="text-primary py-3 border-b border-outline-variant">Pocket Door Kits</a>
+      <a href="shop.html?cat=external-sliding-kits" class="text-primary py-3 border-b border-outline-variant">External Sliding Kits</a>
+      <a href="contact.html" class="bg-brand-gold text-brand-navy px-6 py-3 text-xs font-bold tracking-widest text-center mt-4">GET A QUOTE</a>
+    </div>
+  </div>
+</nav>
+
+<div class="bg-surface-container-high border-b border-outline-variant py-10">
+  <div class="max-w-[1280px] mx-auto px-5 md:px-16">
+    <nav class="flex items-center gap-2 text-xs text-on-surface-variant mb-4">
+      <a href="index.html" class="hover:text-primary transition-colors">Home</a>
+      <span class="material-symbols-outlined text-xs">chevron_right</span>
+      <span id="breadcrumb-cat" class="text-primary font-bold">All Products</span>
+    </nav>
+    <div class="flex flex-col md:flex-row justify-between items-start md:items-end gap-4">
+      <div>
+        <h1 id="page-title" class="text-[32px] md:text-[40px] font-bold text-primary" style="letter-spacing:-0.01em">All Products</h1>
+        <p id="page-subtitle" class="text-on-surface-variant mt-1 text-base">Barn door hardware, handmade doors, pocket door kits and external sliding kits.</p>
+      </div>
+      <div class="flex items-center gap-3">
+        <label class="text-xs tracking-widest text-on-surface-variant font-bold">SORT BY</label>
+        <select id="sort-select" class="border border-outline-variant bg-white px-4 py-2 text-sm text-primary focus:outline-none focus:border-primary">
+          <option value="default">Featured</option>
+          <option value="price-asc">Price: Low to High</option>
+          <option value="price-desc">Price: High to Low</option>
+          <option value="name">Name A–Z</option>
+        </select>
+      </div>
+    </div>
+  </div>
+</div>
+
+<main class="max-w-[1280px] mx-auto px-5 md:px-16 py-12">
+  <div class="flex flex-col lg:flex-row gap-10">
+    <aside class="lg:w-64 flex-shrink-0">
+      <div class="border border-outline-variant bg-white p-6 mb-6">
+        <h3 class="text-xs tracking-widest text-primary mb-5 font-bold">CATEGORIES</h3>
+        <ul class="space-y-1" id="cat-list">
+          <li><button onclick="filterCategory('all')" data-cat="all" class="cat-btn w-full text-left text-sm py-2 px-3 transition-all hover:bg-surface-container text-primary font-bold bg-surface-container">All Products <span class="text-on-surface-variant font-normal">(17)</span></button></li>
+          <li><button onclick="filterCategory('barn-door-hardware')" data-cat="barn-door-hardware" class="cat-btn w-full text-left text-sm py-2 px-3 transition-all hover:bg-surface-container text-on-surface-variant">Barn Door Hardware <span class="text-on-surface-variant font-normal">(6)</span></button></li>
+          <li><button onclick="filterCategory('handmade-doors')" data-cat="handmade-doors" class="cat-btn w-full text-left text-sm py-2 px-3 transition-all hover:bg-surface-container text-on-surface-variant">Handmade Doors <span class="text-on-surface-variant font-normal">(2)</span></button></li>
+          <li><button onclick="filterCategory('pocket-door-kits')" data-cat="pocket-door-kits" class="cat-btn w-full text-left text-sm py-2 px-3 transition-all hover:bg-surface-container text-on-surface-variant">Pocket Door Kits <span class="text-on-surface-variant font-normal">(5)</span></button></li>
+          <li><button onclick="filterCategory('external-sliding-kits')" data-cat="external-sliding-kits" class="cat-btn w-full text-left text-sm py-2 px-3 transition-all hover:bg-surface-container text-on-surface-variant">External Sliding Kits <span class="text-on-surface-variant font-normal">(4)</span></button></li>
+        </ul>
+      </div>
+      <div class="border border-outline-variant bg-white p-6 mb-6">
+        <h3 class="text-xs tracking-widest text-primary mb-5 font-bold">PRICE RANGE</h3>
+        <div class="flex gap-3 items-center mb-4">
+          <div class="flex-1"><label class="text-xs text-on-surface-variant block mb-1">Min £</label><input type="number" id="price-min" value="0" min="0" class="w-full border border-outline-variant px-3 py-2 text-sm focus:outline-none focus:border-primary"/></div>
+          <div class="flex-1"><label class="text-xs text-on-surface-variant block mb-1">Max £</label><input type="number" id="price-max" value="2000" min="0" class="w-full border border-outline-variant px-3 py-2 text-sm focus:outline-none focus:border-primary"/></div>
+        </div>
+        <button onclick="applyPriceFilter()" class="w-full bg-brand-navy text-white text-xs tracking-widest py-3 hover:bg-brand-gold hover:text-brand-navy transition-all font-bold">APPLY</button>
+      </div>
+      <div class="border border-outline-variant bg-white p-6">
+        <h3 class="text-xs tracking-widest text-primary mb-4 font-bold">NOT SURE WHICH SYSTEM?</h3>
+        <p class="text-on-surface-variant text-sm mb-4 leading-relaxed">Our team in Cardiff will talk you through every option.</p>
+        <a href="tel:02921660393" class="block text-center text-primary font-bold mb-3 hover:text-brand-navy transition-colors">029 2166 0393</a>
+        <a href="contact.html" class="block w-full text-center bg-brand-gold text-brand-navy text-xs tracking-widest py-3 font-bold hover:bg-brand-navy hover:text-white transition-all">GET EXPERT ADVICE</a>
+      </div>
+    </aside>
+
+    <div class="flex-1">
+      <div class="flex items-center justify-between mb-6">
+        <p id="results-count" class="text-on-surface-variant text-sm">Showing 17 products</p>
+      </div>
+      <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-6"></div>
+      <div id="no-results" class="hidden text-center py-20">
+        <span class="material-symbols-outlined text-5xl text-outline mb-4 block">search_off</span>
+        <h3 class="text-xl text-primary mb-2 font-bold">No products found</h3>
+        <p class="text-on-surface-variant">Try adjusting your filters or <button onclick="filterCategory('all')" class="text-brand-navy underline font-bold">view all products</button>.</p>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="bg-primary text-on-primary">
+  <div class="max-w-[1280px] mx-auto px-5 md:px-16 pt-12 pb-8">
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 mb-10">
+      <div class="col-span-2 lg:col-span-1">
+        <div class="text-2xl font-bold text-brand-gold mb-4">DoorMate</div>
+        <p class="text-white/60 text-sm">The UK's Leading Sliding Door Specialists since 2009.</p>
+      </div>
+      <div>
+        <h4 class="text-xs tracking-widest text-brand-gold mb-5 font-bold">PRODUCTS</h4>
+        <ul class="space-y-2">
+          <li><a href="shop.html?cat=barn-door-hardware" class="text-white/60 hover:text-white text-sm">Barn Door Hardware</a></li>
+          <li><a href="shop.html?cat=handmade-doors" class="text-white/60 hover:text-white text-sm">Handmade Doors</a></li>
+          <li><a href="shop.html?cat=pocket-door-kits" class="text-white/60 hover:text-white text-sm">Pocket Door Kits</a></li>
+          <li><a href="shop.html?cat=external-sliding-kits" class="text-white/60 hover:text-white text-sm">External Sliding Kits</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-xs tracking-widest text-brand-gold mb-5 font-bold">COMPANY</h4>
+        <ul class="space-y-2">
+          <li><a href="about.html" class="text-white/60 hover:text-white text-sm">About Us</a></li>
+          <li><a href="contact.html" class="text-white/60 hover:text-white text-sm">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-xs tracking-widest text-brand-gold mb-5 font-bold">CONTACT</h4>
+        <a href="tel:02921660393" class="text-white font-bold text-sm hover:text-brand-gold transition-colors block mb-1">029 2166 0393</a>
+        <p class="text-white/60 text-xs">info@doormate.co.uk</p>
+      </div>
+    </div>
+    <div class="border-t border-white/10 pt-6">
+      <p class="text-white/40 text-xs text-center">© 2024 DoorMate. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/products.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/main.js"></script>
+<script>
+  let currentCat = 'all', priceMin = 0, priceMax = 99999, currentSort = 'default';
+
+  function filterCategory(cat) {
+    currentCat = cat;
+    document.querySelectorAll('.cat-btn').forEach(btn => {
+      const active = btn.dataset.cat === cat;
+      btn.classList.toggle('font-bold', active);
+      btn.classList.toggle('bg-surface-container', active);
+      btn.classList.toggle('text-primary', active);
+      btn.classList.toggle('text-on-surface-variant', !active);
+    });
+    renderProducts();
+    const url = new URL(window.location);
+    if (cat === 'all') url.searchParams.delete('cat'); else url.searchParams.set('cat', cat);
+    history.replaceState({}, '', url);
+    const labels = {'all':'All Products','barn-door-hardware':'Barn Door Hardware','handmade-doors':'Handmade Doors','pocket-door-kits':'Pocket Door Kits','external-sliding-kits':'External Sliding Kits'};
+    const subs = {'all':'Barn door hardware, handmade doors, pocket door kits and external sliding kits.','barn-door-hardware':'The world\'s only bespoke barn door hardware manufacturer. Handmade in Cardiff.','handmade-doors':'Solid pine barn doors handcrafted in Cardiff. Made to your exact dimensions.','pocket-door-kits':'Pocket door kits from leading manufacturers. Mirror pocket doors — only UK maker.','external-sliding-kits':'Heavy-duty external sliding kits for outbuildings, garages and garden rooms.'};
+    document.getElementById('page-title').textContent = labels[cat] || 'All Products';
+    document.getElementById('breadcrumb-cat').textContent = labels[cat] || 'All Products';
+    document.getElementById('page-subtitle').textContent = subs[cat] || '';
+  }
+
+  function applyPriceFilter() {
+    priceMin = parseFloat(document.getElementById('price-min').value) || 0;
+    priceMax = parseFloat(document.getElementById('price-max').value) || 99999;
+    renderProducts();
+  }
+
+  function renderProducts() {
+    let products = getProductsByCategory(currentCat).filter(p => p.price >= priceMin && p.price <= priceMax);
+    if (currentSort === 'price-asc') products.sort((a,b) => a.price - b.price);
+    else if (currentSort === 'price-desc') products.sort((a,b) => b.price - a.price);
+    else if (currentSort === 'name') products.sort((a,b) => a.name.localeCompare(b.name));
+    const grid = document.getElementById('products-grid');
+    const noResults = document.getElementById('no-results');
+    document.getElementById('results-count').textContent = `Showing ${products.length} product${products.length !== 1 ? 's' : ''}`;
+    if (products.length === 0) { grid.innerHTML = ''; noResults.classList.remove('hidden'); }
+    else { noResults.classList.add('hidden'); grid.innerHTML = products.map(p => renderProductCard(p)).join(''); }
+  }
+
+  document.getElementById('sort-select').addEventListener('change', e => { currentSort = e.target.value; renderProducts(); });
+  const params = new URLSearchParams(window.location.search);
+  filterCategory(params.get('cat') || 'all');
+</script>
+</body>
+</html>

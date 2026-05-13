@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>DoorMate | The UK's Leading Sliding Door Specialists</title>
+<meta name="description" content="DoorMate — The UK's only bespoke barn door hardware manufacturer. Handmade in Cardiff since 2009. As Seen on George Clarke's Old House New Home — Channel 4."/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+  tailwind.config = {
+    theme: {
+      extend: {
+        "colors": {
+          "primary": "#201f40",
+          "on-surface-variant": "#47464e",
+          "surface-container-highest": "#e5e1e5",
+          "on-primary": "#ffffff",
+          "error": "#ba1a1a",
+          "surface-container-high": "#ebe7ea",
+          "secondary": "#795900",
+          "secondary-container": "#fec335",
+          "secondary-fixed": "#ffdfa0",
+          "background": "#fcf8fc",
+          "surface-container-low": "#f6f2f6",
+          "inverse-surface": "#313033",
+          "primary-container": "#363557",
+          "surface": "#fcf8fc",
+          "on-error": "#ffffff",
+          "outline": "#78767e",
+          "on-background": "#1c1b1e",
+          "on-secondary": "#ffffff",
+          "on-surface": "#1c1b1e",
+          "outline-variant": "#c8c5ce",
+          "surface-container": "#f1edf0",
+          "inverse-on-surface": "#f4eff3",
+          "brand-gold": "#efb627",
+          "brand-navy": "#363557"
+        },
+        "borderRadius": {
+          "DEFAULT": "0px",
+          "lg": "0px",
+          "xl": "0px",
+          "full": "9999px"
+        },
+        "spacing": {
+          "trust-bar-height": "56px",
+          "container-max": "1280px",
+          "gutter": "24px",
+          "unit": "8px",
+          "margin-desktop": "64px",
+          "margin-mobile": "20px"
+        },
+        "fontFamily": {
+          "headline-lg-mobile": ["'Franklin Gothic Demi'", "'Libre Franklin'", "sans-serif"],
+          "headline-md": ["'Franklin Gothic Demi'", "'Libre Franklin'", "sans-serif"],
+          "headline-lg": ["'Franklin Gothic Demi'", "'Libre Franklin'", "sans-serif"],
+          "display-xl": ["'Franklin Gothic Demi'", "'Libre Franklin'", "sans-serif"],
+          "label-caps": ["'Franklin Gothic Demi'", "'Libre Franklin'", "sans-serif"],
+          "body-lg": ["'Franklin Gothic Demi'", "'Libre Franklin'", "sans-serif"],
+          "body-md": ["'Franklin Gothic Demi'", "'Libre Franklin'", "sans-serif"]
+        },
+        "fontSize": {
+          "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+          "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+          "headline-lg": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+          "display-xl": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+          "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "700"}],
+          "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+          "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}]
+        }
+      }
+    }
+  }
+</script>
+<style>
+  body { font-family: 'Franklin Gothic Demi', 'Libre Franklin', 'Franklin Gothic Medium', Arial, sans-serif; }
+  .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+  .hero-gradient { background: linear-gradient(to right, rgba(32, 31, 64, 0.9) 0%, rgba(32, 31, 64, 0.4) 50%, rgba(32, 31, 64, 0) 100%); }
+</style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-brand-gold selection:text-primary">
+
+<!-- Top Navigation -->
+<nav class="bg-brand-navy border-b border-white/10 sticky top-0 z-50 h-[72px]">
+  <div class="max-w-[1280px] mx-auto px-margin-mobile md:px-margin-desktop flex justify-between items-center h-full">
+    <a href="index.html" class="font-headline-md text-headline-md font-bold tracking-tighter text-white cursor-pointer active:scale-95 duration-200">DoorMate</a>
+    <div class="hidden lg:flex items-center gap-5">
+      <!-- Home dropdown -->
+      <div class="relative group">
+        <button class="flex items-center gap-1 text-white font-body-md text-sm hover:text-brand-gold transition-colors">
+          Home <span class="material-symbols-outlined" style="font-size:16px;vertical-align:middle">expand_more</span>
+        </button>
+        <div class="absolute top-full left-0 hidden group-hover:block bg-brand-gold min-w-[210px] z-50 shadow-lg">
+          <a href="#" class="block px-5 py-2.5 text-sm font-bold text-brand-navy hover:bg-brand-navy hover:text-white transition-colors">As Seen On TV</a>
+          <a href="#" class="block px-5 py-2.5 text-sm font-bold text-brand-navy hover:bg-brand-navy hover:text-white transition-colors">News</a>
+          <a href="about.html" class="block px-5 py-2.5 text-sm font-bold text-brand-navy hover:bg-brand-navy hover:text-white transition-colors">About Us</a>
+          <a href="contact.html" class="block px-5 py-2.5 text-sm font-bold text-brand-navy hover:bg-brand-navy hover:text-white transition-colors">Contact</a>
+          <a href="#" class="block px-5 py-2.5 text-sm font-bold text-brand-navy hover:bg-brand-navy hover:text-white transition-colors">Trade</a>
+          <a href="#" class="block px-5 py-2.5 text-sm font-bold text-brand-navy hover:bg-brand-navy hover:text-white transition-colors">Become A Partner</a>
+          <a href="#" class="block px-5 py-2.5 text-sm font-bold text-brand-navy hover:bg-brand-navy hover:text-white transition-colors">Fitters Wanted</a>
+          <a href="#" class="block px-5 py-2.5 text-sm font-bold text-brand-navy hover:bg-brand-navy hover:text-white transition-colors">Dropshipping</a>
+        </div>
+      </div>
+      <a class="text-white/80 text-sm hover:text-brand-gold transition-colors" href="shop.html?cat=doors">Doors</a>
+      <a class="text-white/80 text-sm hover:text-brand-gold transition-colors" href="shop.html?cat=barn-door-hardware">Barn Door Hardware</a>
+      <a class="text-white/80 text-sm hover:text-brand-gold transition-colors" href="shop.html?cat=pocket-door-kits">Pocket Door Kits</a>
+      <a class="text-white/80 text-sm hover:text-brand-gold transition-colors" href="shop.html?cat=internal-sliding-kits">Internal Sliding Door Kits</a>
+      <a class="text-white/80 text-sm hover:text-brand-gold transition-colors" href="shop.html?cat=external-sliding-kits">External Sliding Door Kits</a>
+      <a class="text-white/80 text-sm hover:text-brand-gold transition-colors" href="gallery.html">Gallery</a>
+    </div>
+    <div class="flex items-center gap-4">
+      <a href="cart.html" class="relative">
+        <span class="material-symbols-outlined text-white cursor-pointer hover:text-brand-gold transition-colors">shopping_cart</span>
+        <span class="cart-badge hidden absolute -top-1 -right-1 bg-brand-gold text-brand-navy text-[10px] font-bold w-5 h-5 flex items-center justify-center rounded-full">0</span>
+      </a>
+      <button id="mobile-menu-btn" class="lg:hidden p-1"><span class="material-symbols-outlined text-white">menu</span></button>
+    </div>
+  </div>
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="hidden lg:hidden bg-brand-navy border-t border-white/10">
+    <div class="max-w-[1280px] mx-auto px-margin-mobile py-6 flex flex-col gap-1">
+      <div class="text-white/50 text-xs tracking-widest font-bold py-2">HOME</div>
+      <a href="#" class="text-white/70 py-2 pl-4 border-b border-white/10 hover:text-brand-gold text-sm">As Seen On TV</a>
+      <a href="#" class="text-white/70 py-2 pl-4 border-b border-white/10 hover:text-brand-gold text-sm">News</a>
+      <a href="about.html" class="text-white/70 py-2 pl-4 border-b border-white/10 hover:text-brand-gold text-sm">About Us</a>
+      <a href="contact.html" class="text-white/70 py-2 pl-4 border-b border-white/10 hover:text-brand-gold text-sm">Contact</a>
+      <a href="#" class="text-white/70 py-2 pl-4 border-b border-white/10 hover:text-brand-gold text-sm">Trade</a>
+      <a href="#" class="text-white/70 py-2 pl-4 border-b border-white/10 hover:text-brand-gold text-sm">Become A Partner</a>
+      <a href="#" class="text-white/70 py-2 pl-4 border-b border-white/10 hover:text-brand-gold text-sm">Fitters Wanted</a>
+      <a href="#" class="text-white/70 py-2 pl-4 border-b border-white/10 hover:text-brand-gold text-sm">Dropshipping</a>
+      <div class="text-white/50 text-xs tracking-widest font-bold py-2 mt-2">SHOP</div>
+      <a href="shop.html?cat=doors" class="text-white py-3 border-b border-white/10 hover:text-brand-gold">Doors</a>
+      <a href="shop.html?cat=barn-door-hardware" class="text-white py-3 border-b border-white/10 hover:text-brand-gold">Barn Door Hardware</a>
+      <a href="shop.html?cat=pocket-door-kits" class="text-white py-3 border-b border-white/10 hover:text-brand-gold">Pocket Door Kits</a>
+      <a href="shop.html?cat=internal-sliding-kits" class="text-white py-3 border-b border-white/10 hover:text-brand-gold">Internal Sliding Door Kits</a>
+      <a href="shop.html?cat=external-sliding-kits" class="text-white py-3 border-b border-white/10 hover:text-brand-gold">External Sliding Door Kits</a>
+      <a href="gallery.html" class="text-white py-3 border-b border-white/10 hover:text-brand-gold">Gallery</a>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<header class="relative h-[819px] min-h-[600px] flex items-center overflow-hidden">
+  <div class="absolute inset-0 z-0">
+    <img class="w-full h-full object-cover" src="img/hero-installed.jpg" alt="DoorMate barn door hardware installed in a real home"/>
+    <div class="absolute inset-0 hero-gradient"></div>
+  </div>
+  <div class="relative z-10 max-w-[1280px] mx-auto px-margin-mobile md:px-margin-desktop w-full">
+    <div class="max-w-2xl">
+      <h1 class="font-display-xl text-display-xl text-white mb-6">
+        The UK's Only Barn Door Hardware Manufacturer
+      </h1>
+      <p class="font-body-lg text-body-lg text-white/90 mb-10 border-l-4 border-brand-gold pl-6">
+        Built in Cardiff since 2009. As Seen On Channel 4.
+      </p>
+      <div class="flex flex-wrap gap-4">
+        <a href="shop.html?cat=barn-door-hardware" class="bg-brand-gold text-brand-navy px-10 py-4 font-label-caps text-sm tracking-widest hover:bg-white transition-all active:scale-95">SHOP HARDWARE</a>
+        <a href="shop.html?cat=handmade-doors" class="border-2 border-white text-white px-10 py-4 font-label-caps text-sm tracking-widest hover:bg-white hover:text-brand-navy transition-all active:scale-95">VIEW DOORS</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- Trust Bar -->
+<section class="bg-brand-navy py-6 text-white border-y border-white/10">
+  <div class="max-w-[1280px] mx-auto px-margin-mobile md:px-margin-desktop flex flex-wrap justify-between items-center gap-8">
+    <div class="flex items-center gap-3">
+      <span class="material-symbols-outlined text-brand-gold">calendar_today</span>
+      <span class="font-label-caps text-xs tracking-wider">TRADING SINCE 2009</span>
+    </div>
+    <div class="flex items-center gap-3">
+      <span class="material-symbols-outlined text-brand-gold">tv</span>
+      <span class="font-label-caps text-xs tracking-wider">AS SEEN ON CHANNEL 4</span>
+    </div>
+    <div class="flex items-center gap-3">
+      <span class="material-symbols-outlined text-brand-gold">precision_manufacturing</span>
+      <span class="font-label-caps text-xs tracking-wider">UK BARN DOOR HARDWARE MANUFACTURER</span>
+    </div>
+    <div class="flex items-center gap-3">
+      <span class="material-symbols-outlined text-brand-gold">handyman</span>
+      <span class="font-label-caps text-xs tracking-wider">HANDMADE IN CARDIFF</span>
+    </div>
+  </div>
+</section>
+
+<!-- Product Grid Section -->
+<main class="py-24 bg-surface">
+  <div class="max-w-[1280px] mx-auto px-margin-mobile md:px-margin-desktop">
+    <div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+      <div>
+        <h2 class="font-headline-lg text-headline-lg text-primary mb-2">Our Signature Collections</h2>
+        <p class="text-on-surface-variant font-body-md max-w-xl">Explore our range of barn door hardware, handmade doors and pocket door kits — built for real homes since 2009.</p>
+      </div>
+      <div class="flex gap-2">
+        <button class="p-2 border border-outline hover:border-primary transition-colors">
+          <span class="material-symbols-outlined">chevron_left</span>
+        </button>
+        <button class="p-2 border border-outline hover:border-primary transition-colors">
+          <span class="material-symbols-outlined">chevron_right</span>
+        </button>
+      </div>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
+
+      <!-- Gainesville -->
+      <div class="group bg-white border border-outline-variant flex flex-col hover:border-primary transition-all duration-300">
+        <div class="relative aspect-[4/5] overflow-hidden bg-surface-container">
+          <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="img/gainesville.png" alt="Gainesville Barn Door Hardware Kit"/>
+          <span class="absolute top-4 left-4 bg-brand-navy text-white text-[10px] font-label-caps px-2 py-1">BEST SELLER</span>
+        </div>
+        <div class="p-6 flex flex-col flex-grow">
+          <h3 class="font-headline-md text-lg text-primary mb-2 leading-tight">Gainesville</h3>
+          <p class="text-brand-gold font-bold mb-6 text-xl">from £150.00</p>
+          <a href="https://www.barn-doors.co.uk/?Page_ID=3610&id=754330" class="mt-auto w-full py-3 border-2 border-brand-navy font-label-caps text-xs tracking-widest group-hover:bg-brand-navy group-hover:text-white transition-all active:scale-95 text-center block">BUY NOW</a>
+        </div>
+      </div>
+
+      <!-- Brooklyn -->
+      <div class="group bg-white border border-outline-variant flex flex-col hover:border-primary transition-all duration-300">
+        <div class="relative aspect-[4/5] overflow-hidden bg-surface-container">
+          <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="img/brooklyn-system.jpg" alt="Brooklyn Bi-Parting Barn Door Hardware"/>
+        </div>
+        <div class="p-6 flex flex-col flex-grow">
+          <h3 class="font-headline-md text-lg text-primary mb-2 leading-tight">Brooklyn</h3>
+          <p class="text-brand-gold font-bold mb-6 text-xl">from £290.00</p>
+          <a href="https://www.barn-doors.co.uk/?Page_ID=3610&id=754348" class="mt-auto w-full py-3 border-2 border-brand-navy font-label-caps text-xs tracking-widest group-hover:bg-brand-navy group-hover:text-white transition-all active:scale-95 text-center block">BUY NOW</a>
+        </div>
+      </div>
+
+      <!-- Covington -->
+      <div class="group bg-white border border-outline-variant flex flex-col hover:border-primary transition-all duration-300">
+        <div class="relative aspect-[4/5] overflow-hidden bg-surface-container">
+          <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="img/covington-system.jpg" alt="Covington Single Track Bi-Passing Hardware"/>
+        </div>
+        <div class="p-6 flex flex-col flex-grow">
+          <h3 class="font-headline-md text-lg text-primary mb-2 leading-tight">Covington</h3>
+          <p class="text-brand-gold font-bold mb-6 text-xl">from £375.00</p>
+          <a href="https://www.barn-doors.co.uk/?Page_ID=3610&id=754352" class="mt-auto w-full py-3 border-2 border-brand-navy font-label-caps text-xs tracking-widest group-hover:bg-brand-navy group-hover:text-white transition-all active:scale-95 text-center block">BUY NOW</a>
+        </div>
+      </div>
+
+      <!-- Augusta -->
+      <div class="group bg-white border border-outline-variant flex flex-col hover:border-primary transition-all duration-300">
+        <div class="relative aspect-[4/5] overflow-hidden bg-surface-container">
+          <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="img/augusta-system.jpg" alt="Augusta Double Track Bi-Passing Hardware"/>
+        </div>
+        <div class="p-6 flex flex-col flex-grow">
+          <h3 class="font-headline-md text-lg text-primary mb-2 leading-tight">Augusta</h3>
+          <p class="text-brand-gold font-bold mb-6 text-xl">from £395.00</p>
+          <a href="https://www.barn-doors.co.uk/?Page_ID=3610&id=754357" class="mt-auto w-full py-3 border-2 border-brand-navy font-label-caps text-xs tracking-widest group-hover:bg-brand-navy group-hover:text-white transition-all active:scale-95 text-center block">BUY NOW</a>
+        </div>
+      </div>
+
+      <!-- Detroit -->
+      <div class="group bg-white border border-outline-variant flex flex-col hover:border-primary transition-all duration-300">
+        <div class="relative aspect-[4/5] overflow-hidden bg-surface-container">
+          <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="img/detroit-system.jpg" alt="Detroit Low Headroom Barn Door Hardware"/>
+        </div>
+        <div class="p-6 flex flex-col flex-grow">
+          <h3 class="font-headline-md text-lg text-primary mb-2 leading-tight">Detroit</h3>
+          <p class="text-brand-gold font-bold mb-6 text-xl">from £150.00</p>
+          <a href="https://www.barn-doors.co.uk/?Page_ID=3610&id=824243" class="mt-auto w-full py-3 border-2 border-brand-navy font-label-caps text-xs tracking-widest group-hover:bg-brand-navy group-hover:text-white transition-all active:scale-95 text-center block">BUY NOW</a>
+        </div>
+      </div>
+
+      <!-- Baltimore -->
+      <div class="group bg-white border border-outline-variant flex flex-col hover:border-primary transition-all duration-300">
+        <div class="relative aspect-[4/5] overflow-hidden bg-surface-container">
+          <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="img/baltimore-system.jpg" alt="Baltimore Double Bi-Parting Low Headroom Hardware"/>
+        </div>
+        <div class="p-6 flex flex-col flex-grow">
+          <h3 class="font-headline-md text-lg text-primary mb-2 leading-tight">Baltimore</h3>
+          <p class="text-brand-gold font-bold mb-6 text-xl">from £300.00</p>
+          <a href="https://www.barn-doors.co.uk/?Page_ID=3610&id=975411" class="mt-auto w-full py-3 border-2 border-brand-navy font-label-caps text-xs tracking-widest group-hover:bg-brand-navy group-hover:text-white transition-all active:scale-95 text-center block">BUY NOW</a>
+        </div>
+      </div>
+
+      <!-- Pine Single Barn Door -->
+      <div class="group bg-white border border-outline-variant flex flex-col hover:border-primary transition-all duration-300">
+        <div class="relative aspect-[4/5] overflow-hidden bg-surface-container">
+          <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="img/door-v-brace.jpg" alt="Handmade Pine Single Barn Door"/>
+          <span class="absolute top-4 left-4 bg-brand-gold text-brand-navy text-[10px] font-label-caps px-2 py-1">HANDMADE</span>
+        </div>
+        <div class="p-6 flex flex-col flex-grow">
+          <h3 class="font-headline-md text-lg text-primary mb-2 leading-tight">Pine Single Barn Door</h3>
+          <p class="text-brand-gold font-bold mb-6 text-xl">from £527.00</p>
+          <a href="contact.html" class="mt-auto w-full py-3 border-2 border-brand-navy font-label-caps text-xs tracking-widest group-hover:bg-brand-navy group-hover:text-white transition-all active:scale-95 text-center block">GET A QUOTE</a>
+        </div>
+      </div>
+
+      <!-- Pocket Door Kits -->
+      <div class="group bg-white border border-outline-variant flex flex-col hover:border-primary transition-all duration-300">
+        <div class="relative aspect-[4/5] overflow-hidden bg-surface-container">
+          <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="img/coburn-kit.jpg" alt="Pocket Door Kit"/>
+        </div>
+        <div class="p-6 flex flex-col flex-grow">
+          <h3 class="font-headline-md text-lg text-primary mb-2 leading-tight">Pocket Door Kits</h3>
+          <p class="text-brand-gold font-bold mb-6 text-xl">from £117.60</p>
+          <a href="shop.html?cat=pocket-door-kits" class="mt-auto w-full py-3 border-2 border-brand-navy font-label-caps text-xs tracking-widest group-hover:bg-brand-navy group-hover:text-white transition-all active:scale-95 text-center block">VIEW RANGE</a>
+        </div>
+      </div>
+
+      <!-- External Sliding Kits -->
+      <div class="group bg-white border border-outline-variant flex flex-col hover:border-primary transition-all duration-300">
+        <div class="relative aspect-[4/5] overflow-hidden bg-surface-container">
+          <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="img/dm-75.jpg" alt="External Sliding Kit"/>
+        </div>
+        <div class="p-6 flex flex-col flex-grow">
+          <h3 class="font-headline-md text-lg text-primary mb-2 leading-tight">External Sliding Kits</h3>
+          <p class="text-brand-gold font-bold mb-6 text-xl">from £104.00</p>
+          <a href="shop.html?cat=external-sliding-kits" class="mt-auto w-full py-3 border-2 border-brand-navy font-label-caps text-xs tracking-widest group-hover:bg-brand-navy group-hover:text-white transition-all active:scale-95 text-center block">VIEW RANGE</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</main>
+
+<!-- Footer -->
+<footer class="bg-primary text-on-primary border-t border-primary-container">
+  <div class="max-w-[1280px] mx-auto px-margin-mobile md:px-margin-desktop py-12 flex flex-col md:flex-row justify-between items-center gap-8">
+    <div class="flex flex-col items-center md:items-start gap-3">
+      <div class="font-headline-md text-headline-md font-bold text-brand-gold">DoorMate</div>
+      <div class="font-body-md text-body-md text-on-primary/70 text-center md:text-left">© 2025 DoorMate. Cardiff, South Wales.</div>
+      <div class="text-on-primary/70 text-sm text-center md:text-left">
+        <a href="tel:02921660393" class="hover:text-brand-gold transition-colors">029 2166 0393</a>
+        <span class="mx-2 opacity-40">·</span>
+        <a href="mailto:info@doormate.co.uk" class="hover:text-brand-gold transition-colors">info@doormate.co.uk</a>
+      </div>
+    </div>
+    <div class="flex flex-wrap justify-center gap-6">
+      <a class="font-body-md text-body-md text-on-primary/70 hover:text-brand-gold transition-colors" href="shop.html?cat=barn-door-hardware">Barn Door Hardware</a>
+      <a class="font-body-md text-body-md text-on-primary/70 hover:text-brand-gold transition-colors" href="shop.html?cat=handmade-doors">Handmade Doors</a>
+      <a class="font-body-md text-body-md text-on-primary/70 hover:text-brand-gold transition-colors" href="shop.html?cat=pocket-door-kits">Pocket Door Kits</a>
+      <a class="font-body-md text-body-md text-on-primary/70 hover:text-brand-gold transition-colors" href="shop.html?cat=external-sliding-kits">External Sliding Kits</a>
+      <a class="font-body-md text-body-md text-on-primary/70 hover:text-brand-gold transition-colors" href="about.html">About Us</a>
+      <a class="font-body-md text-body-md text-on-primary/70 hover:text-brand-gold transition-colors" href="contact.html">Contact</a>
+    </div>
+    <div class="flex gap-4">
+      <a href="#" class="w-10 h-10 border border-white/20 flex items-center justify-center hover:bg-brand-gold hover:text-brand-navy transition-all cursor-pointer">
+        <span class="material-symbols-outlined text-sm">share</span>
+      </a>
+      <a href="mailto:info@doormate.co.uk" class="w-10 h-10 border border-white/20 flex items-center justify-center hover:bg-brand-gold hover:text-brand-navy transition-all cursor-pointer">
+        <span class="material-symbols-outlined text-sm">mail</span>
+      </a>
+      <a href="tel:02921660393" class="w-10 h-10 border border-white/20 flex items-center justify-center hover:bg-brand-gold hover:text-brand-navy transition-all cursor-pointer">
+        <span class="material-symbols-outlined text-sm">phone</span>
+      </a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/cart.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

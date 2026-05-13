@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Product | DoorMate</title>
+<meta name="description" content="DoorMate product detail — precision-engineered sliding door solutions. Handmade in Cardiff since 2009."/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script>
+tailwind.config = {
+  theme: { extend: {
+    colors: {"brand-gold":"#efb627","brand-navy":"#363557","primary":"#201f40","primary-container":"#363557","on-primary":"#ffffff","secondary":"#795900","surface":"#fcf8fc","surface-container":"#f1edf0","surface-container-low":"#f6f2f6","surface-container-high":"#ebe7ea","surface-container-highest":"#e5e1e5","on-surface":"#1c1b1e","on-surface-variant":"#47464e","outline":"#78767e","outline-variant":"#c8c5ce","background":"#fcf8fc","on-background":"#1c1b1e","error":"#ba1a1a"},
+    borderRadius: {"DEFAULT":"0px","lg":"0px","xl":"0px","full":"9999px"},
+    fontFamily: {"headline-lg-mobile":["Franklin Gothic Demi","Libre Franklin","Franklin Gothic Medium","Arial","sans-serif"],"headline-md":["Franklin Gothic Demi","Libre Franklin","Franklin Gothic Medium","Arial","sans-serif"],"headline-lg":["Franklin Gothic Demi","Libre Franklin","Franklin Gothic Medium","Arial","sans-serif"],"display-xl":["Franklin Gothic Demi","Libre Franklin","Franklin Gothic Medium","Arial","sans-serif"],"label-caps":["Franklin Gothic Demi","Libre Franklin","Franklin Gothic Medium","Arial","sans-serif"],"body-lg":["Franklin Gothic Demi","Libre Franklin","Franklin Gothic Medium","Arial","sans-serif"],"body-md":["Franklin Gothic Demi","Libre Franklin","Franklin Gothic Medium","Arial","sans-serif"]},
+    fontSize: {"headline-lg-mobile":["32px",{"lineHeight":"1.2","fontWeight":"700"}],"headline-md":["24px",{"lineHeight":"1.3","fontWeight":"600"}],"headline-lg":["40px",{"lineHeight":"1.2","letterSpacing":"-0.01em","fontWeight":"700"}],"display-xl":["64px",{"lineHeight":"1.1","letterSpacing":"-0.02em","fontWeight":"700"}],"label-caps":["12px",{"lineHeight":"1","letterSpacing":"0.1em","fontWeight":"700"}],"body-lg":["18px",{"lineHeight":"1.6","fontWeight":"400"}],"body-md":["16px",{"lineHeight":"1.5","fontWeight":"400"}]}
+  }}
+}
+</script>
+<style>
+  body{font-family:'Franklin Gothic Demi','Libre Franklin','Franklin Gothic Medium',Arial,sans-serif;}
+  .material-symbols-outlined{font-variation-settings:'FILL' 0,'wght' 400,'GRAD' 0,'opsz' 24}
+</style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-brand-gold selection:text-primary">
+
+<nav class="bg-white border-b border-outline-variant sticky top-0 z-50 shadow-sm">
+  <div class="max-w-[1280px] mx-auto px-5 md:px-16 flex justify-between items-center h-[72px]">
+    <a href="index.html" class="text-2xl font-bold tracking-tighter text-primary">DoorMate</a>
+    <div class="hidden lg:flex items-center gap-8">
+      <a href="shop.html?cat=barn-door-hardware" data-page="shop.html" class="text-on-surface-variant hover:text-primary font-body-md transition-colors">Barn Door Hardware</a>
+      <a href="shop.html?cat=handmade-doors" data-page="shop.html" class="text-on-surface-variant hover:text-primary font-body-md transition-colors">Handmade Doors</a>
+      <a href="shop.html?cat=pocket-door-kits" data-page="shop.html" class="text-on-surface-variant hover:text-primary font-body-md transition-colors">Pocket Door Kits</a>
+      <a href="shop.html?cat=external-sliding-kits" data-page="shop.html" class="text-on-surface-variant hover:text-primary font-body-md transition-colors">External Sliding Kits</a>
+    </div>
+    <div class="flex items-center gap-4">
+      <a href="cart.html" class="relative p-1">
+        <span class="material-symbols-outlined text-primary hover:text-brand-gold transition-colors cursor-pointer">shopping_cart</span>
+        <span class="cart-badge hidden absolute -top-1 -right-1 bg-brand-gold text-brand-navy text-[10px] font-bold w-5 h-5 flex items-center justify-center rounded-full">0</span>
+      </a>
+      <a href="contact.html" class="bg-brand-gold text-brand-navy font-label-caps px-6 py-3 text-xs font-bold tracking-widest hover:bg-brand-navy hover:text-white transition-all hidden sm:block">GET A QUOTE</a>
+      <button id="mobile-menu-btn" class="lg:hidden p-1"><span class="material-symbols-outlined text-primary">menu</span></button>
+    </div>
+  </div>
+  <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-outline-variant">
+    <div class="max-w-[1280px] mx-auto px-5 py-6 flex flex-col gap-1">
+      <a href="shop.html?cat=barn-door-hardware" class="text-primary font-body-md py-3 border-b border-outline-variant">Barn Door Hardware</a>
+      <a href="shop.html?cat=handmade-doors" class="text-primary font-body-md py-3 border-b border-outline-variant">Handmade Doors</a>
+      <a href="shop.html?cat=pocket-door-kits" class="text-primary font-body-md py-3 border-b border-outline-variant">Pocket Door Kits</a>
+      <a href="shop.html?cat=external-sliding-kits" class="text-primary font-body-md py-3 border-b border-outline-variant">External Sliding Kits</a>
+      <a href="contact.html" class="bg-brand-gold text-brand-navy font-label-caps px-6 py-3 text-xs font-bold tracking-widest text-center mt-4">GET A QUOTE</a>
+    </div>
+  </div>
+</nav>
+
+<!-- Breadcrumb -->
+<div class="bg-surface-container border-b border-outline-variant py-4">
+  <div class="max-w-[1280px] mx-auto px-5 md:px-16 flex items-center gap-2 text-xs font-body-md text-on-surface-variant">
+    <a href="index.html" class="hover:text-primary transition-colors">Home</a>
+    <span class="material-symbols-outlined text-xs">chevron_right</span>
+    <a href="shop.html" id="bc-cat-link" class="hover:text-primary transition-colors">All Products</a>
+    <span class="material-symbols-outlined text-xs">chevron_right</span>
+    <span id="bc-name" class="text-primary font-bold">Loading…</span>
+  </div>
+</div>
+
+<!-- Product Detail -->
+<main class="max-w-[1280px] mx-auto px-5 md:px-16 py-12">
+  <div id="product-not-found" class="hidden text-center py-24">
+    <span class="material-symbols-outlined text-6xl text-outline mb-6 block">error_outline</span>
+    <h2 class="font-headline-lg text-2xl text-primary mb-2">Product Not Found</h2>
+    <p class="text-on-surface-variant mb-8">The product you're looking for doesn't exist or has been removed.</p>
+    <a href="shop.html" class="bg-brand-navy text-white font-label-caps px-8 py-4 text-xs tracking-widest hover:bg-brand-gold hover:text-brand-navy transition-all font-bold">BROWSE ALL PRODUCTS</a>
+  </div>
+
+  <div id="product-detail" class="hidden">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-16">
+      <!-- Image -->
+      <div>
+        <div class="relative aspect-square overflow-hidden bg-surface-container mb-4">
+          <img id="prod-img" src="" alt="" class="w-full h-full object-cover"/>
+          <span id="prod-badge" class="hidden absolute top-4 left-4 bg-brand-navy text-white text-[10px] font-bold px-3 py-1 tracking-widest"></span>
+        </div>
+        <div class="grid grid-cols-4 gap-3">
+          <div class="aspect-square overflow-hidden bg-surface-container border-2 border-brand-gold cursor-pointer">
+            <img id="thumb-1" src="" alt="" class="w-full h-full object-cover"/>
+          </div>
+          <div class="aspect-square overflow-hidden bg-surface-container border border-outline-variant cursor-pointer hover:border-primary transition-colors">
+            <img id="thumb-2" src="" alt="" class="w-full h-full object-cover opacity-70"/>
+          </div>
+          <div class="aspect-square overflow-hidden bg-surface-container border border-outline-variant cursor-pointer hover:border-primary transition-colors">
+            <img id="thumb-3" src="" alt="" class="w-full h-full object-cover opacity-70"/>
+          </div>
+          <div class="aspect-square overflow-hidden bg-surface-container border border-outline-variant cursor-pointer hover:border-primary transition-colors flex items-center justify-center">
+            <span class="material-symbols-outlined text-outline">add_photo_alternate</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Info -->
+      <div>
+        <p id="prod-cat-label" class="font-label-caps text-xs tracking-widest text-brand-gold mb-2"></p>
+        <h1 id="prod-name" class="font-headline-lg text-[28px] md:text-[36px] font-bold text-primary mb-3 leading-tight"></h1>
+        <div class="flex items-center gap-3 mb-4">
+          <div class="flex gap-1">
+            <span class="material-symbols-outlined text-brand-gold text-sm" style="font-variation-settings:'FILL' 1">star</span>
+            <span class="material-symbols-outlined text-brand-gold text-sm" style="font-variation-settings:'FILL' 1">star</span>
+            <span class="material-symbols-outlined text-brand-gold text-sm" style="font-variation-settings:'FILL' 1">star</span>
+            <span class="material-symbols-outlined text-brand-gold text-sm" style="font-variation-settings:'FILL' 1">star</span>
+            <span class="material-symbols-outlined text-brand-gold text-sm" style="font-variation-settings:'FILL' 1">star</span>
+          </div>
+          <span class="text-on-surface-variant text-xs font-body-md">4.9 (47 reviews)</span>
+          <span class="text-on-surface-variant text-xs font-body-md">·</span>
+          <span id="prod-sku" class="text-on-surface-variant text-xs font-body-md"></span>
+        </div>
+        <p id="prod-price" class="text-brand-gold font-bold text-4xl mb-4"></p>
+        <p class="text-on-surface-variant text-xs font-body-md mb-6">Delivery: £45.00 to UK mainland. <a href="contact.html" class="text-primary font-bold hover:text-brand-navy">Questions? Call 029 2166 0393</a></p>
+        <p id="prod-desc" class="text-on-surface font-body-md text-sm leading-relaxed mb-8 border-l-4 border-brand-gold pl-5 text-on-surface-variant italic"></p>
+
+        <!-- Features -->
+        <div id="prod-features" class="mb-8">
+          <h3 class="font-label-caps text-xs tracking-widest text-primary mb-4">WHAT'S INCLUDED</h3>
+          <ul id="features-list" class="grid grid-cols-1 sm:grid-cols-2 gap-2"></ul>
+        </div>
+
+        <!-- Delivery info -->
+        <div class="bg-surface-container p-4 flex items-center gap-4 mb-8">
+          <span class="material-symbols-outlined text-brand-gold text-2xl">local_shipping</span>
+          <div>
+            <p class="font-bold text-primary text-sm font-body-md">Estimated Delivery: <span id="prod-delivery" class="text-brand-navy"></span> working days</p>
+            <p class="text-on-surface-variant text-xs font-body-md">Tracked delivery. Order before 2pm for same-day dispatch.</p>
+          </div>
+        </div>
+
+        <!-- Add to Cart / Buy Now -->
+        <div class="flex gap-3 mb-6">
+          <div class="flex border border-outline items-center">
+            <button onclick="changeQty(-1)" class="px-4 py-4 hover:bg-surface-container transition-colors font-bold text-primary">−</button>
+            <input type="number" id="qty-input" value="1" min="1" max="99" class="w-16 text-center border-0 focus:outline-none font-body-md text-primary font-bold py-4"/>
+            <button onclick="changeQty(1)" class="px-4 py-4 hover:bg-surface-container transition-colors font-bold text-primary">+</button>
+          </div>
+          <button id="add-to-cart-btn" class="flex-1 bg-brand-navy text-white font-label-caps tracking-widest text-sm py-4 hover:bg-brand-gold hover:text-brand-navy transition-all active:scale-95 font-bold flex items-center justify-center gap-2">
+            <span class="material-symbols-outlined text-lg">shopping_cart</span>ADD TO CART
+          </button>
+        </div>
+        <a id="buy-now-btn" href="cart.html" class="block w-full text-center border-2 border-brand-navy text-primary font-label-caps tracking-widest text-sm py-4 hover:bg-brand-navy hover:text-white transition-all font-bold">BUY NOW — CHECKOUT</a>
+
+        <!-- Trust badges -->
+        <div class="flex flex-wrap gap-6 mt-8 pt-8 border-t border-outline-variant">
+          <div class="flex items-center gap-2 text-xs text-on-surface-variant font-body-md">
+            <span class="material-symbols-outlined text-brand-gold text-lg">verified</span> Trading Since 2009
+          </div>
+          <div class="flex items-center gap-2 text-xs text-on-surface-variant font-body-md">
+            <span class="material-symbols-outlined text-brand-gold text-lg">replay</span> 30-Day Returns
+          </div>
+          <div class="flex items-center gap-2 text-xs text-on-surface-variant font-body-md">
+            <span class="material-symbols-outlined text-brand-gold text-lg">lock</span> Secure Payment
+          </div>
+          <div class="flex items-center gap-2 text-xs text-on-surface-variant font-body-md">
+            <span class="material-symbols-outlined text-brand-gold text-lg">support_agent</span> Expert Support
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tabs: Description / Specs / Reviews -->
+    <div class="border-t border-outline-variant mb-12">
+      <div class="flex gap-0 border-b border-outline-variant">
+        <button onclick="showTab('desc')" data-tab="desc" class="tab-btn px-8 py-4 font-label-caps text-xs tracking-widest border-b-2 border-primary text-primary -mb-[2px]">DESCRIPTION</button>
+        <button onclick="showTab('specs')" data-tab="specs" class="tab-btn px-8 py-4 font-label-caps text-xs tracking-widest border-b-2 border-transparent text-on-surface-variant hover:text-primary transition-colors -mb-[2px]">SPECIFICATIONS</button>
+        <button onclick="showTab('reviews')" data-tab="reviews" class="tab-btn px-8 py-4 font-label-caps text-xs tracking-widest border-b-2 border-transparent text-on-surface-variant hover:text-primary transition-colors -mb-[2px]">REVIEWS (47)</button>
+      </div>
+      <div id="tab-desc" class="py-8 tab-panel">
+        <div class="max-w-3xl">
+          <p id="tab-desc-text" class="text-on-surface font-body-md leading-relaxed mb-6 text-base"></p>
+          <div class="bg-surface-container-high border-l-4 border-brand-gold p-6">
+            <p class="font-bold text-primary font-body-md mb-2">Need something made to measure?</p>
+            <p class="text-on-surface-variant text-sm font-body-md">All DoorMate barn door hardware and handmade doors are available in custom sizes. <a href="contact.html" class="text-brand-navy font-bold underline hover:text-primary">Contact our team</a> for a bespoke quote.</p>
+          </div>
+        </div>
+      </div>
+      <div id="tab-specs" class="py-8 tab-panel hidden">
+        <div class="max-w-2xl">
+          <table id="specs-table" class="w-full border-collapse">
+          </table>
+        </div>
+      </div>
+      <div id="tab-reviews" class="py-8 tab-panel hidden">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+          <div class="bg-white p-6 border border-outline-variant">
+            <div class="flex gap-1 mb-3">
+              <span class="material-symbols-outlined text-brand-gold text-sm" style="font-variation-settings:'FILL' 1">star</span>
+              <span class="material-symbols-outlined text-brand-gold text-sm" style="font-variation-settings:'FILL' 1">star</span>
+              <span class="material-symbols-outlined text-brand-gold text-sm" style="font-variation-settings:'FILL' 1">star</span>
+              <span class="material-symbols-outlined text-brand-gold text-sm" style="font-variation-settings:'FILL' 1">star</span>
+              <span class="material-symbols-outlined text-brand-gold text-sm" style="font-variation-settings:'FILL' 1">star</span>
+            </div>
+            <p class="text-on-surface text-sm leading-relaxed mb-4 font-body-md">"Absolutely brilliant product. Installed it myself in under 2 hours following the guide on their website. The quality is exceptional for the price."</p>
+            <div class="flex items-center gap-2 text-xs text-on-surface-variant font-body-md"><div class="w-8 h-8 bg-brand-navy flex items-center justify-center text-white font-bold text-xs">RA</div>R. Adams · London · Verified Purchase</div>
+          </div>
+          <div class="bg-white p-6 border border-outline-variant">
+            <div class="flex gap-1 mb-3">
+              <span class="material-symbols-outlined text-brand-gold text-sm" style="font-variation-settings:'FILL' 1">star</span>
+              <span class="material-symbols-outlined text-brand-gold text-sm" style="font-variation-settings:'FILL' 1">star</span>
+              <span class="material-symbols-outlined text-brand-gold text-sm" style="font-variation-settings:'FILL' 1">star</span>
+              <span class="material-symbols-outlined text-brand-gold text-sm" style="font-variation-settings:'FILL' 1">star</span>
+              <span class="material-symbols-outlined text-brand-gold text-sm" style="font-variation-settings:'FILL' 1">star</span>
+            </div>
+            <p class="text-on-surface text-sm leading-relaxed mb-4 font-body-md">"We used DoorMate throughout our extension project. Incredibly well-made, everything fits perfectly and the support team was genuinely helpful when we had a query."</p>
+            <div class="flex items-center gap-2 text-xs text-on-surface-variant font-body-md"><div class="w-8 h-8 bg-brand-gold flex items-center justify-center text-brand-navy font-bold text-xs">LW</div>L. Watson · Bristol · Trade Account</div>
+          </div>
+        </div>
+        <a href="#" class="font-label-caps text-xs tracking-widest text-primary border-b-2 border-brand-gold pb-1 hover:text-brand-navy">VIEW ALL REVIEWS</a>
+      </div>
+    </div>
+
+    <!-- Related Products -->
+    <div>
+      <h2 class="font-headline-lg text-2xl text-primary mb-8">You May Also Like</h2>
+      <div id="related-products" class="grid grid-cols-2 lg:grid-cols-4 gap-6"></div>
+    </div>
+  </div>
+</main>
+
+<!-- Footer -->
+<footer class="bg-primary text-on-primary mt-16">
+  <div class="max-w-[1280px] mx-auto px-5 md:px-16 pt-12 pb-8">
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 mb-10">
+      <div class="col-span-2 lg:col-span-1">
+        <div class="text-2xl font-bold text-brand-gold mb-4">DoorMate</div>
+        <p class="text-white/60 text-sm mb-4">The UK's Leading Sliding Door Specialists since 2009.</p>
+        <p class="text-white/60 text-xs mt-2">029 2166 0393</p>
+        <p class="text-white/60 text-xs mt-1">info@doormate.co.uk</p>
+      </div>
+      <div>
+        <h4 class="font-label-caps text-xs tracking-widest text-brand-gold mb-5">PRODUCTS</h4>
+        <ul class="space-y-2">
+          <li><a href="shop.html?cat=barn-door-hardware" class="text-white/60 hover:text-white text-sm">Barn Door Hardware</a></li>
+          <li><a href="shop.html?cat=handmade-doors" class="text-white/60 hover:text-white text-sm">Handmade Doors</a></li>
+          <li><a href="shop.html?cat=pocket-door-kits" class="text-white/60 hover:text-white text-sm">Pocket Door Kits</a></li>
+          <li><a href="shop.html?cat=external-sliding-kits" class="text-white/60 hover:text-white text-sm">External Sliding Kits</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-label-caps text-xs tracking-widest text-brand-gold mb-5">COMPANY</h4>
+        <ul class="space-y-2">
+          <li><a href="about.html" class="text-white/60 hover:text-white text-sm">About Us</a></li>
+          <li><a href="contact.html" class="text-white/60 hover:text-white text-sm">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-label-caps text-xs tracking-widest text-brand-gold mb-5">SUPPORT</h4>
+        <ul class="space-y-2">
+          <li><a href="#" class="text-white/60 hover:text-white text-sm">Delivery Info</a></li>
+          <li><a href="#" class="text-white/60 hover:text-white text-sm">Returns Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-white/10 pt-6">
+      <p class="text-white/40 text-xs text-center">© 2026 DoorMate. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/products.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/main.js"></script>
+<script>
+  const params = new URLSearchParams(window.location.search);
+  const productId = parseInt(params.get('id'));
+  const product = getProductById(productId);
+
+  function changeQty(delta) {
+    const input = document.getElementById('qty-input');
+    const newVal = Math.max(1, Math.min(99, parseInt(input.value || 1) + delta));
+    input.value = newVal;
+  }
+
+  function addToCartFromProduct() {
+    const qty = parseInt(document.getElementById('qty-input').value) || 1;
+    addToCart(product.id, qty);
+  }
+
+  function showTab(name) {
+    document.querySelectorAll('.tab-panel').forEach(p => p.classList.add('hidden'));
+    document.querySelectorAll('.tab-btn').forEach(b => {
+      b.classList.remove('border-primary', 'text-primary');
+      b.classList.add('border-transparent', 'text-on-surface-variant');
+    });
+    document.getElementById('tab-' + name).classList.remove('hidden');
+    const btn = document.querySelector(`[data-tab="${name}"]`);
+    btn.classList.add('border-primary', 'text-primary');
+    btn.classList.remove('border-transparent', 'text-on-surface-variant');
+  }
+
+  function catLabel(cat) {
+    const labels = {
+      'barn-door-hardware':'Barn Door Hardware',
+      'handmade-doors':'Handmade Doors',
+      'pocket-door-kits':'Pocket Door Kits',
+      'external-sliding-kits':'External Sliding Kits',
+      'internal-sliding-kits':'Internal Sliding Kits'
+    };
+    return labels[cat] || cat;
+  }
+
+  if (!product) {
+    document.getElementById('product-not-found').classList.remove('hidden');
+    document.title = 'Product Not Found | DoorMate';
+  } else {
+    document.getElementById('product-detail').classList.remove('hidden');
+    document.title = `${product.name} | DoorMate`;
+    document.querySelector('meta[name="description"]').content = product.shortDesc;
+
+    // Breadcrumb
+    document.getElementById('bc-name').textContent = product.name;
+    document.getElementById('bc-cat-link').href = `shop.html?cat=${product.category}`;
+    document.getElementById('bc-cat-link').textContent = catLabel(product.category);
+
+    // Images
+    document.getElementById('prod-img').src = product.img;
+    document.getElementById('prod-img').alt = product.name;
+    ['thumb-1','thumb-2','thumb-3'].forEach(id => {
+      document.getElementById(id).src = product.img;
+      document.getElementById(id).alt = product.name;
+    });
+
+    // Badge
+    if (product.badge) {
+      const b = document.getElementById('prod-badge');
+      b.textContent = product.badge;
+      b.classList.remove('hidden');
+    }
+
+    document.getElementById('prod-cat-label').textContent = catLabel(product.category).toUpperCase();
+    document.getElementById('prod-name').textContent = product.name;
+    document.getElementById('prod-sku').textContent = 'SKU: ' + product.sku;
+    document.getElementById('prod-price').textContent = formatPrice(product);
+    document.getElementById('prod-desc').textContent = product.shortDesc;
+    document.getElementById('prod-delivery').textContent = product.deliveryDays;
+
+    // Features list
+    document.getElementById('features-list').innerHTML = product.features.map(f =>
+      `<li class="flex items-start gap-2 text-sm font-body-md text-on-surface"><span class="material-symbols-outlined text-brand-gold text-base mt-0.5">check_circle</span>${f}</li>`
+    ).join('');
+
+    // Tab: description
+    document.getElementById('tab-desc-text').textContent = product.description;
+
+    // Tab: specs
+    const specRows = Object.entries(product.specs).map(([k, v], i) =>
+      `<tr class="${i % 2 === 0 ? 'bg-surface-container' : 'bg-white'}">
+        <td class="px-5 py-3 font-label-caps text-xs tracking-widest text-on-surface-variant border-r border-outline-variant w-48">${k.toUpperCase()}</td>
+        <td class="px-5 py-3 font-body-md text-sm text-on-surface">${v}</td>
+      </tr>`
+    ).join('');
+    document.getElementById('specs-table').innerHTML = specRows;
+
+    // Add to cart button
+    document.getElementById('add-to-cart-btn').addEventListener('click', () => {
+      const qty = parseInt(document.getElementById('qty-input').value) || 1;
+      addToCart(product.id, qty);
+    });
+
+    // Buy now — if product has external buy link, go there; otherwise go to cart after adding
+    const buyBtn = document.getElementById('buy-now-btn');
+    if (product.buyLink) {
+      buyBtn.href = product.buyLink;
+      buyBtn.target = '_blank';
+      buyBtn.rel = 'noopener';
+    } else {
+      buyBtn.addEventListener('click', e => {
+        e.preventDefault();
+        addToCartFromProduct();
+        window.location.href = 'cart.html';
+      });
+    }
+
+    // Related products (same category, excluding current)
+    const related = PRODUCTS.filter(p => p.category === product.category && p.id !== product.id).slice(0, 4);
+    const fallback = PRODUCTS.filter(p => p.id !== product.id).slice(0, 4);
+    document.getElementById('related-products').innerHTML = (related.length >= 2 ? related : fallback)
+      .slice(0, 4).map(p => renderProductCard(p, true)).join('');
+  }
+</script>
+</body>
+</html>

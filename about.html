@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>About Us | DoorMate — The UK's Leading Sliding Door Specialists</title>
+<meta name="description" content="Learn about DoorMate — handcrafting sliding doors and hardware in Cardiff since 2009. As seen on George Clarke's Old House New Home — Channel 4."/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script>
+tailwind.config = {
+  theme: { extend: {
+    colors: {"brand-gold":"#efb627","brand-navy":"#363557","primary":"#201f40","primary-container":"#363557","on-primary":"#ffffff","secondary":"#795900","surface":"#fcf8fc","surface-container":"#f1edf0","surface-container-low":"#f6f2f6","surface-container-high":"#ebe7ea","surface-container-highest":"#e5e1e5","on-surface":"#1c1b1e","on-surface-variant":"#47464e","outline":"#78767e","outline-variant":"#c8c5ce","background":"#fcf8fc","on-background":"#1c1b1e"},
+    borderRadius: {"DEFAULT":"0px","lg":"0px","xl":"0px","full":"9999px"},
+    fontFamily: {"headline-md":["Franklin Gothic Demi","Libre Franklin","Franklin Gothic Medium","Arial","sans-serif"],"headline-lg":["Franklin Gothic Demi","Libre Franklin","Franklin Gothic Medium","Arial","sans-serif"],"display-xl":["Franklin Gothic Demi","Libre Franklin","Franklin Gothic Medium","Arial","sans-serif"],"label-caps":["Franklin Gothic Demi","Libre Franklin","Franklin Gothic Medium","Arial","sans-serif"],"body-lg":["Franklin Gothic Demi","Libre Franklin","Franklin Gothic Medium","Arial","sans-serif"],"body-md":["Franklin Gothic Demi","Libre Franklin","Franklin Gothic Medium","Arial","sans-serif"]},
+    fontSize: {"headline-md":["24px",{"lineHeight":"1.3","fontWeight":"600"}],"headline-lg":["40px",{"lineHeight":"1.2","letterSpacing":"-0.01em","fontWeight":"700"}],"display-xl":["64px",{"lineHeight":"1.1","letterSpacing":"-0.02em","fontWeight":"700"}],"label-caps":["12px",{"lineHeight":"1","letterSpacing":"0.1em","fontWeight":"700"}],"body-lg":["18px",{"lineHeight":"1.6","fontWeight":"400"}],"body-md":["16px",{"lineHeight":"1.5","fontWeight":"400"}]}
+  }}
+}
+</script>
+<style>
+  body{font-family:'Franklin Gothic Demi','Libre Franklin','Franklin Gothic Medium',Arial,sans-serif;}
+  .material-symbols-outlined{font-variation-settings:'FILL' 0,'wght' 400,'GRAD' 0,'opsz' 24}
+</style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-brand-gold selection:text-primary">
+
+<nav class="bg-white border-b border-outline-variant sticky top-0 z-50 shadow-sm">
+  <div class="max-w-[1280px] mx-auto px-5 md:px-16 flex justify-between items-center h-[72px]">
+    <a href="index.html" class="text-2xl font-bold tracking-tighter text-primary">DoorMate</a>
+    <div class="hidden lg:flex items-center gap-8">
+      <a href="shop.html?cat=barn-door-hardware" data-page="shop.html" class="text-on-surface-variant hover:text-primary font-body-md transition-colors">Barn Door Hardware</a>
+      <a href="shop.html?cat=handmade-doors" data-page="shop.html" class="text-on-surface-variant hover:text-primary font-body-md transition-colors">Handmade Doors</a>
+      <a href="shop.html?cat=pocket-door-kits" data-page="shop.html" class="text-on-surface-variant hover:text-primary font-body-md transition-colors">Pocket Door Kits</a>
+      <a href="shop.html?cat=external-sliding-kits" data-page="shop.html" class="text-on-surface-variant hover:text-primary font-body-md transition-colors">External Sliding Kits</a>
+    </div>
+    <div class="flex items-center gap-4">
+      <a href="cart.html" class="relative p-1">
+        <span class="material-symbols-outlined text-primary hover:text-brand-gold transition-colors cursor-pointer">shopping_cart</span>
+        <span class="cart-badge hidden absolute -top-1 -right-1 bg-brand-gold text-brand-navy text-[10px] font-bold w-5 h-5 flex items-center justify-center rounded-full">0</span>
+      </a>
+      <a href="contact.html" class="bg-brand-gold text-brand-navy font-label-caps px-6 py-3 text-xs font-bold tracking-widest hover:bg-brand-navy hover:text-white transition-all hidden sm:block">GET A QUOTE</a>
+      <button id="mobile-menu-btn" class="lg:hidden p-1"><span class="material-symbols-outlined text-primary">menu</span></button>
+    </div>
+  </div>
+  <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-outline-variant">
+    <div class="max-w-[1280px] mx-auto px-5 py-6 flex flex-col gap-1">
+      <a href="shop.html?cat=barn-door-hardware" class="text-primary font-body-md py-3 border-b border-outline-variant">Barn Door Hardware</a>
+      <a href="shop.html?cat=handmade-doors" class="text-primary font-body-md py-3 border-b border-outline-variant">Handmade Doors</a>
+      <a href="shop.html?cat=pocket-door-kits" class="text-primary font-body-md py-3 border-b border-outline-variant">Pocket Door Kits</a>
+      <a href="shop.html?cat=external-sliding-kits" class="text-primary font-body-md py-3 border-b border-outline-variant">External Sliding Kits</a>
+      <a href="contact.html" class="bg-brand-gold text-brand-navy font-label-caps px-6 py-3 text-xs font-bold tracking-widest text-center mt-4">GET A QUOTE</a>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Banner -->
+<header class="relative h-[420px] flex items-end overflow-hidden">
+  <div class="absolute inset-0">
+    <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxb0KjCFwVBBhQ1ymY1ylweEbAWBKdBkdyCUmDNLw7WFQfU10TlekQx8_BMlUGbBeX5RlURd1HdEJc-GDNMs4DeWRZqApgPCjeRbfAXC7WFwucSLlzc5gHptwExQKPQhl-3HT5X0i9BUfWb0x7_sdV_RZg_ceDeZdNkJZaqvmrKhz5dcgDdKEch0MBK2WTTZxAZfeb7TpOivxROXhSbUp1KoiyUp80NKWe3eg3SMrB4f5oUg7gF4Bh17XuGCyULTd7Mb2CJssB5Gk" alt="DoorMate workshop Cardiff" class="w-full h-full object-cover"/>
+    <div class="absolute inset-0 bg-gradient-to-t from-primary via-primary/60 to-primary/10"></div>
+  </div>
+  <div class="relative z-10 max-w-[1280px] mx-auto px-5 md:px-16 w-full pb-14">
+    <nav class="flex items-center gap-2 text-xs font-body-md text-white/60 mb-4">
+      <a href="index.html" class="hover:text-white">Home</a>
+      <span class="material-symbols-outlined text-xs">chevron_right</span>
+      <span class="text-white">About Us</span>
+    </nav>
+    <p class="font-label-caps text-xs tracking-widest text-brand-gold mb-2">OUR STORY</p>
+    <h1 class="font-display-xl text-[36px] md:text-[56px] font-bold text-white leading-tight">Built on Craft.<br/>Driven by Precision.</h1>
+  </div>
+</header>
+
+<!-- Intro -->
+<section id="story" class="py-20 bg-white">
+  <div class="max-w-[1280px] mx-auto px-5 md:px-16">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+      <div>
+        <p class="font-label-caps text-xs tracking-widest text-brand-gold mb-4">WHO WE ARE</p>
+        <h2 class="font-headline-lg text-3xl md:text-4xl text-primary mb-6 leading-tight">The UK's Leading Sliding Door Specialists</h2>
+        <p class="text-on-surface-variant font-body-md mb-5 leading-relaxed">DoorMate was founded in 2009 by Terry Burnett, a craftsman from Cardiff who spotted a gap in the market for high-quality, fairly priced sliding door hardware that actually worked in real British homes.</p>
+        <p class="text-on-surface-variant font-body-md mb-5 leading-relaxed">What started as a one-man operation from a Cardiff workshop has grown into the UK's most trusted sliding door brand — the world's only bespoke barn door hardware manufacturer — with a team of skilled craftspeople dedicated to transforming how people move through their homes.</p>
+        <p class="text-on-surface-variant font-body-md leading-relaxed">Today, DoorMate supplies homeowners, architects and builders across the UK with precision-engineered hardware and handcrafted timber doors — all designed and manufactured in Wales.</p>
+      </div>
+      <div class="relative">
+        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCwUB-Voh8V3AtV7Uo_h9YwNRA0ihew7U2TVpSy6GAiQ6A4XWEAyHA3vDMDZeCMyvDB7PTpUi7tRIS1hM3Mtq120JWh1-ECxJS6D68UdMcNaTnMVMtOZIjClYcb3VmVYzqziq4FxenBrBQQM0GFDVctbCHe6-Bn5VZG2vdWKn6apbSXDrt2759--EDwSiYyWykiIP5RreqVmBHQVh5LQtt9iR_CfxL-VNOcnhHmwV_37Z15lklU2dMYbiyKnJWECHQFRCHm9dpBE4c" alt="DoorMate sliding door installation" class="w-full aspect-[4/3] object-cover"/>
+        <div class="absolute -bottom-6 -right-6 bg-brand-gold p-6 hidden md:block">
+          <p class="font-headline-md text-3xl font-bold text-brand-navy">15+</p>
+          <p class="font-label-caps text-xs tracking-widest text-brand-navy">YEARS OF CRAFT</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Stats -->
+<section class="bg-brand-navy py-16">
+  <div class="max-w-[1280px] mx-auto px-5 md:px-16">
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+      <div>
+        <p class="font-display-xl text-4xl md:text-6xl font-bold text-brand-gold mb-2">15+</p>
+        <p class="font-label-caps text-xs tracking-widest text-white/70">YEARS IN BUSINESS</p>
+      </div>
+      <div>
+        <p class="font-display-xl text-4xl md:text-6xl font-bold text-brand-gold mb-2">40k+</p>
+        <p class="font-label-caps text-xs tracking-widest text-white/70">DOORS INSTALLED</p>
+      </div>
+      <div>
+        <p class="font-display-xl text-4xl md:text-6xl font-bold text-brand-gold mb-2">4,000+</p>
+        <p class="font-label-caps text-xs tracking-widest text-white/70">5-STAR REVIEWS</p>
+      </div>
+      <div>
+        <p class="font-display-xl text-4xl md:text-6xl font-bold text-brand-gold mb-2">UK #1</p>
+        <p class="font-label-caps text-xs tracking-widest text-white/70">BARN DOOR HARDWARE</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Timeline -->
+<section class="py-20 bg-surface">
+  <div class="max-w-[1280px] mx-auto px-5 md:px-16">
+    <div class="text-center mb-16">
+      <p class="font-label-caps text-xs tracking-widest text-brand-gold mb-3">OUR JOURNEY</p>
+      <h2 class="font-headline-lg text-headline-lg text-primary">A Decade and a Half of Excellence</h2>
+    </div>
+    <div class="max-w-3xl mx-auto">
+      <div class="relative">
+        <div class="absolute left-[19px] top-0 bottom-0 w-0.5 bg-outline-variant md:left-1/2 md:-translate-x-px"></div>
+        <div class="space-y-12">
+          <!-- 2009 -->
+          <div class="relative flex items-start gap-8 md:justify-end md:pr-[calc(50%+2rem)]">
+            <div class="flex-shrink-0 w-10 h-10 bg-brand-gold flex items-center justify-center z-10 relative">
+              <span class="material-symbols-outlined text-brand-navy text-lg">handyman</span>
+            </div>
+            <div class="bg-white border border-outline-variant p-6 flex-1 md:flex-initial md:w-80">
+              <p class="font-label-caps text-xs tracking-widest text-brand-gold mb-2">2009</p>
+              <h3 class="font-bold text-primary font-body-md mb-2">Founded in Cardiff</h3>
+              <p class="text-on-surface-variant text-sm font-body-md">Terry Burnett launches DoorMate from a Cardiff workshop, specialising in bespoke sliding door hardware for residential clients.</p>
+            </div>
+          </div>
+          <!-- 2013 -->
+          <div class="relative flex items-start gap-8 md:pl-[calc(50%+2rem)]">
+            <div class="absolute left-[19px] md:left-1/2 md:-translate-x-1/2 flex-shrink-0 w-10 h-10 bg-brand-navy flex items-center justify-center z-10">
+              <span class="material-symbols-outlined text-brand-gold text-lg">precision_manufacturing</span>
+            </div>
+            <div class="ml-[3.5rem] md:ml-0 bg-white border border-outline-variant p-6 flex-1 md:w-80">
+              <p class="font-label-caps text-xs tracking-widest text-brand-gold mb-2">2013</p>
+              <h3 class="font-bold text-primary font-body-md mb-2">Gainesville Range Launched</h3>
+              <p class="text-on-surface-variant text-sm font-body-md">DoorMate expands its barn door hardware range, launching the Gainesville — still one of our most popular systems today.</p>
+            </div>
+          </div>
+          <!-- 2017 -->
+          <div class="relative flex items-start gap-8 md:justify-end md:pr-[calc(50%+2rem)]">
+            <div class="flex-shrink-0 w-10 h-10 bg-brand-gold flex items-center justify-center z-10 relative">
+              <span class="material-symbols-outlined text-brand-navy text-lg">tv</span>
+            </div>
+            <div class="bg-white border border-outline-variant p-6 flex-1 md:flex-initial md:w-80">
+              <p class="font-label-caps text-xs tracking-widest text-brand-gold mb-2">2017</p>
+              <h3 class="font-bold text-primary font-body-md mb-2">As Seen on Channel 4</h3>
+              <p class="text-on-surface-variant text-sm font-body-md">DoorMate products are featured on George Clarke's Old House New Home — Channel 4, bringing national recognition.</p>
+            </div>
+          </div>
+          <!-- 2020 -->
+          <div class="relative flex items-start gap-8 md:pl-[calc(50%+2rem)]">
+            <div class="absolute left-[19px] md:left-1/2 md:-translate-x-1/2 flex-shrink-0 w-10 h-10 bg-brand-navy flex items-center justify-center z-10">
+              <span class="material-symbols-outlined text-brand-gold text-lg">storefront</span>
+            </div>
+            <div class="ml-[3.5rem] md:ml-0 bg-white border border-outline-variant p-6 flex-1 md:w-80">
+              <p class="font-label-caps text-xs tracking-widest text-brand-gold mb-2">2020</p>
+              <h3 class="font-bold text-primary font-body-md mb-2">New Cardiff Workshop</h3>
+              <p class="text-on-surface-variant text-sm font-body-md">A purpose-built manufacturing facility opens in Cardiff, enabling a full bespoke made-to-measure service for barn door hardware.</p>
+            </div>
+          </div>
+          <!-- 2026 -->
+          <div class="relative flex items-start gap-8 md:justify-end md:pr-[calc(50%+2rem)]">
+            <div class="flex-shrink-0 w-10 h-10 bg-brand-gold flex items-center justify-center z-10 relative">
+              <span class="material-symbols-outlined text-brand-navy text-lg">star</span>
+            </div>
+            <div class="bg-white border border-outline-variant p-6 flex-1 md:flex-initial md:w-80">
+              <p class="font-label-caps text-xs tracking-widest text-brand-gold mb-2">2026</p>
+              <h3 class="font-bold text-primary font-body-md mb-2">40,000 Doors Milestone</h3>
+              <p class="text-on-surface-variant text-sm font-body-md">DoorMate surpasses 40,000 doors installed across the UK with over 4,000 five-star reviews and a growing national trade account network.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Workshop Section -->
+<section id="workshop" class="py-20 bg-white">
+  <div class="max-w-[1280px] mx-auto px-5 md:px-16">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+      <div>
+        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBIswOYEU67ETvaBya-TKLfRAmQHsZFkYUR9g6ULQjDpXQNau5wEosGx1ESbYgxiTeBngrHf4GlJr7nnzd0cQCZ-4hE-jc0nAxJe5ln7HJqXxw4BXis3-v0iX8A6IbVJDT7v3TCHdMYkgUo7iF-SejXgjLoAig3FMkNgxdGdBm-MHpo5gPflG_tuBZNDugCqpz-sYh6bRXZ8FsnmyUoIdrhGrWBhWKXY5ZuIlmFhj1W5HzzJBoqqI5qkt8v_0eRqPDd9u-kcasczw4" alt="Cardiff workshop" class="w-full aspect-[4/3] object-cover"/>
+      </div>
+      <div id="cardiff">
+        <p class="font-label-caps text-xs tracking-widest text-brand-gold mb-4">HANDMADE IN CARDIFF</p>
+        <h2 class="font-headline-lg text-3xl text-primary mb-6">Our Workshop</h2>
+        <p class="text-on-surface-variant font-body-md mb-5 leading-relaxed">Our Cardiff production facility is home to skilled craftspeople who build every piece of DoorMate barn door hardware by hand. Every kit passes through our specialists before it leaves the workshop — from component selection to final quality inspection.</p>
+        <p class="text-on-surface-variant font-body-md mb-8 leading-relaxed">We use precision machining alongside traditional finishing techniques, ensuring that each system meets the exacting standards our customers expect — and that no two custom orders are ever the same.</p>
+        <div class="grid grid-cols-2 gap-4">
+          <div class="bg-surface-container p-5 border-l-4 border-brand-gold">
+            <p class="font-bold text-2xl text-primary mb-1">Bespoke</p>
+            <p class="text-on-surface-variant text-sm font-body-md">Custom sizes available</p>
+          </div>
+          <div class="bg-surface-container p-5 border-l-4 border-brand-gold">
+            <p class="font-bold text-2xl text-primary mb-1">Cardiff</p>
+            <p class="text-on-surface-variant text-sm font-body-md">UK manufactured hardware</p>
+          </div>
+          <div class="bg-surface-container p-5 border-l-4 border-brand-gold">
+            <p class="font-bold text-2xl text-primary mb-1">2009</p>
+            <p class="text-on-surface-variant text-sm font-body-md">Trading since</p>
+          </div>
+          <div class="bg-surface-container p-5 border-l-4 border-brand-gold">
+            <p class="font-bold text-2xl text-primary mb-1">Ch.4</p>
+            <p class="text-on-surface-variant text-sm font-body-md">As seen on Channel 4</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Values -->
+<section class="py-20 bg-surface-container">
+  <div class="max-w-[1280px] mx-auto px-5 md:px-16">
+    <div class="text-center mb-14">
+      <p class="font-label-caps text-xs tracking-widest text-brand-gold mb-3">WHAT WE STAND FOR</p>
+      <h2 class="font-headline-lg text-headline-lg text-primary">Our Values</h2>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div class="bg-white p-8 border border-outline-variant">
+        <div class="w-12 h-12 bg-brand-gold flex items-center justify-center mb-6">
+          <span class="material-symbols-outlined text-brand-navy text-2xl">handyman</span>
+        </div>
+        <h3 class="font-bold text-primary text-lg font-body-md mb-3">Genuine Craftsmanship</h3>
+        <p class="text-on-surface-variant text-sm font-body-md leading-relaxed">Every piece of barn door hardware is handmade in Cardiff. We don't outsource what defines us — the quality in our hands is the quality that arrives at your door.</p>
+      </div>
+      <div class="bg-white p-8 border border-outline-variant">
+        <div class="w-12 h-12 bg-brand-navy flex items-center justify-center mb-6">
+          <span class="material-symbols-outlined text-brand-gold text-2xl">workspace_premium</span>
+        </div>
+        <h3 class="font-bold text-primary text-lg font-body-md mb-3">Quality Without Compromise</h3>
+        <p class="text-on-surface-variant text-sm font-body-md leading-relaxed">We never cut corners. Every component is tested to exceed expectations and each product carries a minimum 5-year structural warranty.</p>
+      </div>
+      <div class="bg-white p-8 border border-outline-variant">
+        <div class="w-12 h-12 bg-brand-gold flex items-center justify-center mb-6">
+          <span class="material-symbols-outlined text-brand-navy text-2xl">support_agent</span>
+        </div>
+        <h3 class="font-bold text-primary text-lg font-body-md mb-3">Real People, Real Advice</h3>
+        <p class="text-on-surface-variant text-sm font-body-md leading-relaxed">We're proud to be based in Cardiff and staffed by people who genuinely know sliding doors. Call us — you'll speak to someone who can help, not a script.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="py-20 bg-brand-navy text-white text-center">
+  <div class="max-w-2xl mx-auto px-5 md:px-16">
+    <p class="font-label-caps text-xs tracking-widest text-brand-gold mb-4">READY TO GET STARTED?</p>
+    <h2 class="font-headline-lg text-3xl md:text-4xl text-white mb-6">Let's Build Something Beautiful Together</h2>
+    <p class="text-white/70 font-body-md mb-4">Whether you're a homeowner, architect or trade professional — our team is ready to help you find the perfect solution.</p>
+    <p class="text-white/70 font-body-md mb-10">Call us on <a href="tel:02921660393" class="text-brand-gold font-bold hover:text-white transition-colors">029 2166 0393</a> or browse our range below.</p>
+    <div class="flex flex-wrap justify-center gap-4">
+      <a href="shop.html" class="bg-brand-gold text-brand-navy font-label-caps px-10 py-4 text-xs tracking-widest font-bold hover:bg-white transition-all">BROWSE PRODUCTS</a>
+      <a href="contact.html" class="border-2 border-white text-white font-label-caps px-10 py-4 text-xs tracking-widest font-bold hover:bg-white hover:text-brand-navy transition-all">CONTACT US</a>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-primary text-on-primary">
+  <div class="max-w-[1280px] mx-auto px-5 md:px-16 pt-16 pb-8">
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+      <div class="col-span-2 lg:col-span-1">
+        <div class="text-2xl font-bold text-brand-gold mb-4">DoorMate</div>
+        <p class="text-white/60 font-body-md text-sm mb-4">The UK's Leading Sliding Door Specialists since 2009.</p>
+        <p class="text-white/60 text-xs mt-2">029 2166 0393</p>
+        <p class="text-white/60 text-xs mt-1">info@doormate.co.uk</p>
+      </div>
+      <div>
+        <h4 class="font-label-caps text-xs tracking-widest text-brand-gold mb-5">PRODUCTS</h4>
+        <ul class="space-y-2">
+          <li><a href="shop.html?cat=barn-door-hardware" class="text-white/60 hover:text-white text-sm font-body-md">Barn Door Hardware</a></li>
+          <li><a href="shop.html?cat=handmade-doors" class="text-white/60 hover:text-white text-sm font-body-md">Handmade Doors</a></li>
+          <li><a href="shop.html?cat=pocket-door-kits" class="text-white/60 hover:text-white text-sm font-body-md">Pocket Door Kits</a></li>
+          <li><a href="shop.html?cat=external-sliding-kits" class="text-white/60 hover:text-white text-sm font-body-md">External Sliding Kits</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-label-caps text-xs tracking-widest text-brand-gold mb-5">COMPANY</h4>
+        <ul class="space-y-2">
+          <li><a href="about.html" class="text-white font-bold text-sm font-body-md">About Us</a></li>
+          <li><a href="contact.html" class="text-white/60 hover:text-white text-sm font-body-md">Contact</a></li>
+          <li><a href="about.html#workshop" class="text-white/60 hover:text-white text-sm font-body-md">Cardiff Workshop</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-label-caps text-xs tracking-widest text-brand-gold mb-5">SUPPORT</h4>
+        <ul class="space-y-2">
+          <li><a href="#" class="text-white/60 hover:text-white text-sm font-body-md">Delivery Info</a></li>
+          <li><a href="#" class="text-white/60 hover:text-white text-sm font-body-md">Returns Policy</a></li>
+          <li><a href="#" class="text-white/60 hover:text-white text-sm font-body-md">Warranty</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-white/10 pt-6">
+      <p class="text-white/40 text-xs font-body-md text-center">© 2026 DoorMate. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/products.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

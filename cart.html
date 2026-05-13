@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Your Cart | DoorMate</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script>
+tailwind.config = {
+  theme: { extend: {
+    colors: {"brand-gold":"#efb627","brand-navy":"#363557","primary":"#201f40","primary-container":"#363557","on-primary":"#ffffff","secondary":"#795900","surface":"#fcf8fc","surface-container":"#f1edf0","surface-container-low":"#f6f2f6","surface-container-high":"#ebe7ea","surface-container-highest":"#e5e1e5","on-surface":"#1c1b1e","on-surface-variant":"#47464e","outline":"#78767e","outline-variant":"#c8c5ce","background":"#fcf8fc","error":"#ba1a1a"},
+    borderRadius: {"DEFAULT":"0px","lg":"0px","xl":"0px","full":"9999px"},
+    fontFamily: {"headline-md":["Franklin Gothic Demi","Libre Franklin","Franklin Gothic Medium","Arial","sans-serif"],"headline-lg":["Franklin Gothic Demi","Libre Franklin","Franklin Gothic Medium","Arial","sans-serif"],"label-caps":["Franklin Gothic Demi","Libre Franklin","Franklin Gothic Medium","Arial","sans-serif"],"body-lg":["Franklin Gothic Demi","Libre Franklin","Franklin Gothic Medium","Arial","sans-serif"],"body-md":["Franklin Gothic Demi","Libre Franklin","Franklin Gothic Medium","Arial","sans-serif"]},
+    fontSize: {"headline-md":["24px",{"lineHeight":"1.3","fontWeight":"600"}],"headline-lg":["40px",{"lineHeight":"1.2","fontWeight":"700"}],"label-caps":["12px",{"lineHeight":"1","letterSpacing":"0.1em","fontWeight":"700"}],"body-lg":["18px",{"lineHeight":"1.6","fontWeight":"400"}],"body-md":["16px",{"lineHeight":"1.5","fontWeight":"400"}]}
+  }}
+}
+</script>
+<style>
+  body{font-family:'Franklin Gothic Demi','Libre Franklin','Franklin Gothic Medium',Arial,sans-serif;}
+  .material-symbols-outlined{font-variation-settings:'FILL' 0,'wght' 400,'GRAD' 0,'opsz' 24}
+</style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-brand-gold selection:text-primary">
+
+<nav class="bg-white border-b border-outline-variant sticky top-0 z-50 shadow-sm">
+  <div class="max-w-[1280px] mx-auto px-5 md:px-16 flex justify-between items-center h-[72px]">
+    <a href="index.html" class="text-2xl font-bold tracking-tighter text-primary">DoorMate</a>
+    <div class="hidden lg:flex items-center gap-8">
+      <a href="shop.html?cat=barn-door-hardware" data-page="shop.html" class="text-on-surface-variant hover:text-primary font-body-md transition-colors">Barn Door Hardware</a>
+      <a href="shop.html?cat=handmade-doors" data-page="shop.html" class="text-on-surface-variant hover:text-primary font-body-md transition-colors">Handmade Doors</a>
+      <a href="shop.html?cat=pocket-door-kits" data-page="shop.html" class="text-on-surface-variant hover:text-primary font-body-md transition-colors">Pocket Door Kits</a>
+      <a href="shop.html?cat=external-sliding-kits" data-page="shop.html" class="text-on-surface-variant hover:text-primary font-body-md transition-colors">External Sliding Kits</a>
+    </div>
+    <div class="flex items-center gap-4">
+      <a href="cart.html" class="relative p-1">
+        <span class="material-symbols-outlined text-brand-gold cursor-pointer">shopping_cart</span>
+        <span class="cart-badge hidden absolute -top-1 -right-1 bg-brand-gold text-brand-navy text-[10px] font-bold w-5 h-5 flex items-center justify-center rounded-full">0</span>
+      </a>
+      <a href="contact.html" class="bg-brand-gold text-brand-navy font-label-caps px-6 py-3 text-xs font-bold tracking-widest hover:bg-brand-navy hover:text-white transition-all hidden sm:block">GET A QUOTE</a>
+      <button id="mobile-menu-btn" class="lg:hidden p-1"><span class="material-symbols-outlined text-primary">menu</span></button>
+    </div>
+  </div>
+  <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-outline-variant">
+    <div class="max-w-[1280px] mx-auto px-5 py-6 flex flex-col gap-1">
+      <a href="shop.html?cat=barn-door-hardware" class="text-primary font-body-md py-3 border-b border-outline-variant">Barn Door Hardware</a>
+      <a href="shop.html?cat=handmade-doors" class="text-primary font-body-md py-3 border-b border-outline-variant">Handmade Doors</a>
+      <a href="shop.html?cat=pocket-door-kits" class="text-primary font-body-md py-3 border-b border-outline-variant">Pocket Door Kits</a>
+      <a href="shop.html?cat=external-sliding-kits" class="text-primary font-body-md py-3 border-b border-outline-variant">External Sliding Kits</a>
+      <a href="contact.html" class="bg-brand-gold text-brand-navy font-label-caps px-6 py-3 text-xs font-bold tracking-widest text-center mt-4">GET A QUOTE</a>
+    </div>
+  </div>
+</nav>
+
+<div class="bg-surface-container border-b border-outline-variant py-4">
+  <div class="max-w-[1280px] mx-auto px-5 md:px-16 flex items-center gap-2 text-xs font-body-md text-on-surface-variant">
+    <a href="index.html" class="hover:text-primary transition-colors">Home</a>
+    <span class="material-symbols-outlined text-xs">chevron_right</span>
+    <span class="text-primary font-bold">Shopping Cart</span>
+  </div>
+</div>
+
+<main class="max-w-[1280px] mx-auto px-5 md:px-16 py-12">
+  <h1 class="font-headline-lg text-3xl text-primary mb-10">Shopping Cart</h1>
+
+  <!-- Empty Cart -->
+  <div id="empty-cart" class="hidden text-center py-24">
+    <span class="material-symbols-outlined text-6xl text-outline mb-6 block">shopping_cart</span>
+    <h2 class="font-headline-md text-2xl text-primary mb-3">Your cart is empty</h2>
+    <p class="text-on-surface-variant font-body-md mb-10">Discover our range of sliding door solutions.</p>
+    <a href="shop.html" class="bg-brand-navy text-white font-label-caps px-10 py-4 text-xs tracking-widest hover:bg-brand-gold hover:text-brand-navy transition-all font-bold">BROWSE PRODUCTS</a>
+  </div>
+
+  <!-- Cart Contents -->
+  <div id="cart-contents" class="hidden">
+    <div class="flex flex-col lg:flex-row gap-10">
+
+      <!-- Items -->
+      <div class="flex-1">
+        <div class="border border-outline-variant bg-white mb-4 hidden md:grid" style="grid-template-columns: auto 1fr auto auto auto">
+          <div class="col-span-2 px-6 py-3 font-label-caps text-xs tracking-widest text-on-surface-variant border-b border-outline-variant">PRODUCT</div>
+          <div class="px-6 py-3 font-label-caps text-xs tracking-widest text-on-surface-variant border-b border-outline-variant text-center">PRICE</div>
+          <div class="px-6 py-3 font-label-caps text-xs tracking-widest text-on-surface-variant border-b border-outline-variant text-center">QTY</div>
+          <div class="px-6 py-3 font-label-caps text-xs tracking-widest text-on-surface-variant border-b border-outline-variant text-right">TOTAL</div>
+        </div>
+        <div id="cart-items-list" class="border border-outline-variant bg-white divide-y divide-outline-variant"></div>
+        <div class="flex justify-between items-center mt-6">
+          <a href="shop.html" class="flex items-center gap-2 font-label-caps text-xs tracking-widest text-on-surface-variant hover:text-primary transition-colors">
+            <span class="material-symbols-outlined text-sm">arrow_back</span> CONTINUE SHOPPING
+          </a>
+          <button onclick="clearCart(); renderCart();" class="font-label-caps text-xs tracking-widest text-error hover:text-on-surface transition-colors">CLEAR CART</button>
+        </div>
+      </div>
+
+      <!-- Order Summary -->
+      <div class="lg:w-96">
+        <div class="border border-outline-variant bg-white p-8 sticky top-24">
+          <h2 class="font-headline-md text-xl text-primary mb-6">Order Summary</h2>
+          <div class="space-y-3 mb-6">
+            <div class="flex justify-between font-body-md text-sm">
+              <span class="text-on-surface-variant">Subtotal</span>
+              <span id="summary-subtotal" class="text-primary font-bold"></span>
+            </div>
+            <div class="flex justify-between font-body-md text-sm">
+              <span class="text-on-surface-variant">Delivery</span>
+              <span id="summary-delivery" class="text-primary font-bold"></span>
+            </div>
+          </div>
+          <div class="mb-6">
+            <label class="font-label-caps text-xs tracking-widest text-on-surface-variant block mb-2">DISCOUNT CODE</label>
+            <div class="flex gap-0">
+              <input type="text" id="discount-code" placeholder="Enter code" class="flex-1 border border-outline-variant px-4 py-3 text-sm focus:outline-none focus:border-primary font-body-md"/>
+              <button onclick="applyDiscount()" class="bg-surface-container-high border border-l-0 border-outline-variant px-5 font-label-caps text-xs tracking-widest hover:bg-brand-navy hover:text-white transition-all">APPLY</button>
+            </div>
+            <p id="discount-msg" class="text-xs mt-2 font-body-md hidden"></p>
+          </div>
+          <div class="border-t border-outline-variant pt-5 mb-6">
+            <div class="flex justify-between font-bold text-lg">
+              <span class="text-primary font-headline-md">Total</span>
+              <span id="summary-total" class="text-brand-navy font-headline-md text-xl"></span>
+            </div>
+          </div>
+          <a href="checkout.html" class="block w-full text-center bg-brand-navy text-white font-label-caps tracking-widest text-sm py-5 hover:bg-brand-gold hover:text-brand-navy transition-all font-bold mb-3">PROCEED TO CHECKOUT</a>
+          <div class="flex items-center justify-center gap-6 pt-4 border-t border-outline-variant">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Visa.svg/512px-Visa.svg.png" alt="Visa" class="h-5 opacity-60"/>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Mastercard-logo.svg/640px-Mastercard-logo.svg.png" alt="Mastercard" class="h-5 opacity-60"/>
+            <span class="material-symbols-outlined text-outline text-2xl">lock</span>
+            <span class="font-label-caps text-xs text-on-surface-variant">SSL Secure</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<!-- Footer -->
+<footer class="bg-primary text-on-primary mt-16">
+  <div class="max-w-[1280px] mx-auto px-5 md:px-16 pt-12 pb-8">
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 mb-10">
+      <div class="col-span-2 lg:col-span-1">
+        <div class="text-2xl font-bold text-brand-gold mb-4">DoorMate</div>
+        <p class="text-white/60 text-sm mb-4">The UK's Leading Sliding Door Specialists since 2009.</p>
+        <p class="text-white/60 text-xs mt-2">029 2166 0393</p>
+        <p class="text-white/60 text-xs mt-1">info@doormate.co.uk</p>
+      </div>
+      <div>
+        <h4 class="font-label-caps text-xs tracking-widest text-brand-gold mb-5">PRODUCTS</h4>
+        <ul class="space-y-2">
+          <li><a href="shop.html?cat=barn-door-hardware" class="text-white/60 hover:text-white text-sm">Barn Door Hardware</a></li>
+          <li><a href="shop.html?cat=handmade-doors" class="text-white/60 hover:text-white text-sm">Handmade Doors</a></li>
+          <li><a href="shop.html?cat=pocket-door-kits" class="text-white/60 hover:text-white text-sm">Pocket Door Kits</a></li>
+          <li><a href="shop.html?cat=external-sliding-kits" class="text-white/60 hover:text-white text-sm">External Sliding Kits</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-label-caps text-xs tracking-widest text-brand-gold mb-5">COMPANY</h4>
+        <ul class="space-y-2">
+          <li><a href="about.html" class="text-white/60 hover:text-white text-sm">About Us</a></li>
+          <li><a href="contact.html" class="text-white/60 hover:text-white text-sm">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-label-caps text-xs tracking-widest text-brand-gold mb-5">SUPPORT</h4>
+        <ul class="space-y-2">
+          <li><a href="#" class="text-white/60 hover:text-white text-sm">Delivery Info</a></li>
+          <li><a href="#" class="text-white/60 hover:text-white text-sm">Returns Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-white/10 pt-6">
+      <p class="text-white/40 text-xs text-center">© 2026 DoorMate. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/products.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/main.js"></script>
+<script>
+  const DELIVERY_COST = 45.00;
+
+  function renderCart() {
+    const cart = getCart();
+    if (cart.length === 0) {
+      document.getElementById('empty-cart').classList.remove('hidden');
+      document.getElementById('cart-contents').classList.add('hidden');
+      return;
+    }
+    document.getElementById('empty-cart').classList.add('hidden');
+    document.getElementById('cart-contents').classList.remove('hidden');
+
+    const subtotal = getCartTotal();
+    const total = subtotal + DELIVERY_COST;
+
+    document.getElementById('summary-subtotal').textContent = '£' + subtotal.toFixed(2);
+    document.getElementById('summary-delivery').textContent = '£' + DELIVERY_COST.toFixed(2);
+    document.getElementById('summary-total').textContent = '£' + total.toFixed(2);
+
+    document.getElementById('cart-items-list').innerHTML = cart.map(item => {
+      const p = getProductById(item.id);
+      if (!p) return '';
+      const lineTotal = (p.price * item.qty).toFixed(2);
+      return `<div class="p-5 flex flex-col sm:flex-row sm:items-center gap-4">
+        <a href="product.html?id=${p.id}" class="flex-shrink-0 w-20 h-20 bg-surface-container overflow-hidden">
+          <img src="${p.img}" alt="${p.name}" class="w-full h-full object-cover"/>
+        </a>
+        <div class="flex-1 min-w-0">
+          <a href="product.html?id=${p.id}" class="font-bold text-primary font-body-md text-sm hover:text-brand-navy transition-colors">${p.name}</a>
+          <p class="text-on-surface-variant text-xs font-body-md mt-1">SKU: ${p.sku}</p>
+          <p class="text-brand-gold font-bold text-base mt-1 sm:hidden">£${p.price.toFixed(2)}</p>
+        </div>
+        <div class="hidden sm:block text-primary font-bold font-body-md min-w-[80px] text-center">£${p.price.toFixed(2)}</div>
+        <div class="flex items-center border border-outline-variant">
+          <button onclick="updateQty(${p.id}, ${item.qty - 1}); renderCart();" class="px-3 py-2 hover:bg-surface-container transition-colors font-bold text-primary text-sm">−</button>
+          <span class="px-4 py-2 font-bold text-primary font-body-md text-sm min-w-[40px] text-center">${item.qty}</span>
+          <button onclick="updateQty(${p.id}, ${item.qty + 1}); renderCart();" class="px-3 py-2 hover:bg-surface-container transition-colors font-bold text-primary text-sm">+</button>
+        </div>
+        <div class="min-w-[90px] text-right">
+          <p class="font-bold text-primary font-body-md">£${lineTotal}</p>
+          <button onclick="removeFromCart(${p.id}); renderCart();" class="text-xs text-error hover:text-on-surface font-body-md mt-1 transition-colors">Remove</button>
+        </div>
+      </div>`;
+    }).join('');
+  }
+
+  function applyDiscount() {
+    const code = document.getElementById('discount-code').value.trim().toUpperCase();
+    const msg = document.getElementById('discount-msg');
+    msg.classList.remove('hidden');
+    if (code === 'DOORMATE10') {
+      msg.className = 'text-xs mt-2 font-body-md text-green-700';
+      msg.textContent = 'Code applied! 10% discount added.';
+    } else {
+      msg.className = 'text-xs mt-2 font-body-md text-error';
+      msg.textContent = 'Invalid discount code.';
+    }
+  }
+
+  renderCart();
+</script>
+</body>
+</html>
